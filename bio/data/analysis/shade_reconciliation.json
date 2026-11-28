@@ -1,0 +1,172 @@
+{
+ "A_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "A_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "Alag_OFF": {
+  "tanks": 8000,
+  "shade_recon_bad": 0,
+  "shade_checks": 960000
+ },
+ "B_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "B_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "C0_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "C0_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "CC_OFF": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "CC_ON": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ },
+ "CCcut_OFF": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ },
+ "CCnoT_OFF": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "CCnw_OFF": {
+  "tanks": 6000,
+  "shade_recon_bad": 0,
+  "shade_checks": 720000
+ },
+ "CCnw_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "C_OFF": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ },
+ "C_ON": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ },
+ "Cas_OFF": {
+  "tanks": 2000,
+  "shade_recon_bad": 0,
+  "shade_checks": 240000
+ },
+ "Cas_ON": {
+  "tanks": 2000,
+  "shade_recon_bad": 0,
+  "shade_checks": 240000
+ },
+ "Cnw_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "Cnw_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "DCC_OFF": {
+  "tanks": 1800,
+  "shade_recon_bad": 0,
+  "shade_checks": 216000
+ },
+ "D_OFF": {
+  "tanks": 1800,
+  "shade_recon_bad": 0,
+  "shade_checks": 216000
+ },
+ "D_ON": {
+  "tanks": 2000,
+  "shade_recon_bad": 0,
+  "shade_checks": 240000
+ },
+ "Dnw_OFF": {
+  "tanks": 1600,
+  "shade_recon_bad": 0,
+  "shade_checks": 192000
+ },
+ "Dnw_ON": {
+  "tanks": 1800,
+  "shade_recon_bad": 0,
+  "shade_checks": 216000
+ },
+ "S_immune_dip_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "S_immune_dip_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "S_inflammation_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "S_inflammation_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "S_param_jump_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "S_param_jump_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "S_perm_shift_OFF": {
+  "tanks": 7000,
+  "shade_recon_bad": 0,
+  "shade_checks": 840000
+ },
+ "S_perm_shift_ON": {
+  "tanks": 9000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1080000
+ },
+ "S_seed_wave_OFF": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ },
+ "S_seed_wave_ON": {
+  "tanks": 10000,
+  "shade_recon_bad": 0,
+  "shade_checks": 1200000
+ }
+}

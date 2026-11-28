@@ -1,0 +1,35 @@
+PREFLIGHT PASS: 34/34 checks
+PASS | v4 code+params hash recorded (read-only use) | ff64a98f43c0c9f8
+PASS | update sequence (quick fix/UPDATE ALL/undo/Timestamp/do it again/autocorrect) verified on all 13 arm base sets | 
+PASS | redstone torch self-test: clamps p>1, converts numeric string, rejects NaN | 2 corrections, 1 rejection
+PASS | A_OFF: determinism 0/30 mismatches | 0
+PASS | A_OFF: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | A_OFF: monthly reconciliation failures 0 | 0
+PASS | B_ON: determinism 0/30 mismatches | 0
+PASS | B_ON: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | B_ON: monthly reconciliation failures 0 | 0
+PASS | C_ON: determinism 0/30 mismatches | 0
+PASS | C_ON: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | C_ON: monthly reconciliation failures 0 | 0
+PASS | D_ON: determinism 0/10 mismatches | 0
+PASS | D_ON: whole vs decomposed (K=4) signature 0/10 mismatches | 0
+PASS | D_ON: monthly reconciliation failures 0 | 0
+PASS | async variant: 20 runs, monthly reconciliation failures 0 | 0
+PASS | A_OFF primary shedding equals v4 baseline on the same seeds | 200/200
+PASS | shocks off -> 0 events | 0
+PASS | shocks on -> mean events/run near 120/24 = 5 | 4.91
+PASS | sponge OFF arms hold no sponge cells | 0
+PASS | MIDI writer (mido) round trip | 
+PASS | v4 directory unchanged during preflight | 
+PASS | BIO: every sourced organ property has an entry with URL in SOURCES.md | missing=[] proxies/assumptions flagged=8
+PASS | BIO: organ ellipsoids do not overlap on the 24^3 grid | 0
+PASS | BIO: voxel volume within 25% of the mass-scaled ellipsoid for every organ | [np.float64(0.99), np.float64(0.97), np.float64(0.97), np.float64(1.08), np.float64(1.15), np.float64(0.96), np.float64(0.9)]
+PASS | BIO: ellipsoid volume / ICRP mass constant across mass-referenced organs | 1.0
+PASS | BIO: arrival route distributions are proper and restricted to each lineage's organs | 
+PASS | BIO: tuned couplings file present (tune stage ran first) | {'f_lung': 0.10448108702142296, 'f_liver': 0.19282025683597548, 'e_sin': 0.6231551704137545, 'e_bbb': 0.2719403394980776, 'r_lymph': 0.1287932826857247, 'r_perit': 0.37486901651668797, 'b_o2': 0.5246303025990793, 'g_imm': 0.9011805712864273, 'a_perm': 1.0555908370704077}
+PASS | CARPET: CC_ON determinism + whole vs decomposed 0/30 mismatches, reconciliation failures 0 | mm=0 rf=0
+PASS | CARPET: motile beat frequencies reproduce the sourced values (lung ~14.2 Hz, brain ~36.4 Hz) within 15% | [1.19, 14.25, 0.42, -2.1, 35.49, 0.43, 1.47]
+PASS | CARPET: cutting the strings destroys wave order in motile carpets (R_wave drops) | ([0.71, 0.374], [0.184, 0.194])
+PASS | CARPET: non-carpet arms carry no carpet state | 
+PASS | SHADING: shade/voxel-band rasters whole vs decomposed identical 0/30; monthly shade reconciliation (whole = sum of 4 parts, Levy-by-band = Levy) failures 0 | bad=0 rb=0
+PASS | SHADING: band cuts and tones as documented | 

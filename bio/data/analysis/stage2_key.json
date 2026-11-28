@@ -1,0 +1,318 @@
+{
+ "regimes": {
+  "silhouette": {
+   "2": 0.47593443335693125,
+   "3": 0.4573649616693965,
+   "4": 0.3131225585240614,
+   "5": 0.29995408110275573,
+   "6": 0.2396484834309391
+  },
+  "k": 2
+ },
+ "overlaps": {
+  "D_OFF": {
+   "organ_groups": 1108,
+   "frac_organs_cooccupied_by_2plus_lineages": 0.27978339350180503,
+   "frac_runs_2plus_lineages_present": 0.5333333333333333,
+   "frac_runs_2plus_lineages_overt": 0.2922222222222222
+  },
+  "D_ON": {
+   "organ_groups": 912,
+   "frac_organs_cooccupied_by_2plus_lineages": 0.23135964912280702,
+   "frac_runs_2plus_lineages_present": 0.6935,
+   "frac_runs_2plus_lineages_overt": 0.1305
+  },
+  "Dnw_OFF": {
+   "organ_groups": 960,
+   "frac_organs_cooccupied_by_2plus_lineages": 0.24479166666666666,
+   "frac_runs_2plus_lineages_present": 0.42625,
+   "frac_runs_2plus_lineages_overt": 0.229375
+  },
+  "Dnw_ON": {
+   "organ_groups": 791,
+   "frac_organs_cooccupied_by_2plus_lineages": 0.20859671302149177,
+   "frac_runs_2plus_lineages_present": 0.5555555555555556,
+   "frac_runs_2plus_lineages_overt": 0.11277777777777778
+  },
+  "v4_vs_C_OFF": {
+   "first_month_overlap": 0.9504920666800563,
+   "first_month_ks_p": 0.034832688428292916,
+   "overt_count_overlap": 0.90415,
+   "reservoir_count_overlap": 0.8910249999999997
+  },
+  "v4_vs_C_ON": {
+   "first_month_overlap": 0.9413952383296696,
+   "first_month_ks_p": 0.08430024056555961,
+   "overt_count_overlap": 0.9743333333333334,
+   "reservoir_count_overlap": 0.7034222222222223
+  }
+ },
+ "residuals": {
+  "worst_terms_C_ON": {
+   "z_ge2[Prostate]": 8.96,
+   "z_ge2[ER+ Breast]": 8.56,
+   "z_ge2[Colorectal]": 4.91,
+   "z_tvd[Prostate]": 4.58,
+   "z_tvd[Colorectal]": 3.99,
+   "z_inc[Prostate]": 3.8
+  },
+  "worst_terms_v4_ON": {
+   "z_ge2[Prostate]": 9.81,
+   "z_ge2[ER+ Breast]": 5.95,
+   "z_inc[Prostate]": 2.91,
+   "z_inc[Lung]": 2.41,
+   "z_ge2[Colorectal]": 2.34,
+   "z_p_dtc[ER+ Breast]": 2.07
+  },
+  "dormant_pool_by_organ_k<400": {
+   "C_OFF": {
+    "bone": 484,
+    "lung": 554,
+    "liver": 654,
+    "lymph": 94,
+    "brain": 283,
+    "skin": 139,
+    "peritoneum": 161
+   },
+   "C_ON": {
+    "bone": 392,
+    "lung": 478,
+    "liver": 545,
+    "lymph": 85,
+    "brain": 212,
+    "skin": 106,
+    "peritoneum": 122
+   },
+   "A_OFF": {
+    "bone": 319,
+    "lung": 212,
+    "liver": 264,
+    "lymph": 55,
+    "brain": 147,
+    "skin": 40,
+    "peritoneum": 55
+   },
+   "A_ON": {
+    "bone": 282,
+    "lung": 262,
+    "liver": 310,
+    "lymph": 66,
+    "brain": 150,
+    "skin": 49,
+    "peritoneum": 71
+   }
+  },
+  "acf_residual": {
+   "A_OFF": [
+    -0.02,
+    -0.269,
+    -0.037,
+    0.001,
+    -0.191,
+    -0.172,
+    0.153,
+    0.086,
+    -0.17,
+    0.072,
+    0.068,
+    0.006
+   ],
+   "B_OFF": [
+    0.073,
+    -0.154,
+    -0.173,
+    -0.138,
+    -0.096,
+    -0.088,
+    -0.032,
+    -0.053,
+    0.063,
+    0.078,
+    0.105,
+    0.007
+   ],
+   "C0_OFF": [
+    -0.068,
+    -0.226,
+    0.054,
+    -0.004,
+    -0.206,
+    -0.253,
+    0.044,
+    0.245,
+    -0.228,
+    0.033,
+    0.22,
+    -0.012
+   ],
+   "C_OFF": [
+    -0.078,
+    -0.117,
+    -0.119,
+    0.023,
+    0.038,
+    -0.258,
+    0.027,
+    -0.08,
+    0.007,
+    0.057,
+    0.102,
+    -0.139
+   ],
+   "A_ON": [
+    -0.141,
+    -0.048,
+    -0.165,
+    0.008,
+    -0.084,
+    -0.262,
+    0.02,
+    0.137,
+    -0.027,
+    -0.042,
+    0.133,
+    -0.028
+   ],
+   "C_ON": [
+    -0.229,
+    0.075,
+    -0.151,
+    0.072,
+    -0.097,
+    -0.147,
+    -0.07,
+    -0.072,
+    0.0,
+    0.018,
+    0.011,
+    0.061
+   ],
+   "D_ON": [
+    -0.129,
+    -0.216,
+    0.005,
+    0.084,
+    -0.127,
+    -0.313,
+    -0.027,
+    0.218,
+    -0.036,
+    -0.016,
+    0.075,
+    0.077
+   ]
+  },
+  "acf_band_95": 0.189,
+  "explained": {
+   "C_OFF": {
+    "n": 10000,
+    "mcfadden_type_only": 0.0767482800985172,
+    "plus_sampled_params": 0.08855953847907572,
+    "plus_shock_counts": 0.1419190669269944,
+    "plus_realized_shed": 0.5750572967186498,
+    "coef_params_and_shocks": {
+     "R_circ": -0.051,
+     "R_dorm": -0.008,
+     "vt": -0.251,
+     "col_accept": 0.055,
+     "shed_mult": 0.087,
+     "exit_mult": 0.841,
+     "rest_load": 0.028,
+     "homing": -0.006,
+     "k_arrival": -0.014,
+     "k_wake": 0.011,
+     "crowd_k": -0.024,
+     "imm_exh": 0.037,
+     "shock_inflammation": 0.038,
+     "shock_perm_shift": -0.026,
+     "shock_immune_dip": 0.001,
+     "shock_seed_wave": 0.591,
+     "shock_param_jump": 0.038
+    }
+   },
+   "C_ON": {
+    "n": 10000,
+    "mcfadden_type_only": 0.0699239605074734,
+    "plus_sampled_params": 0.0855979308695256,
+    "plus_shock_counts": 0.12185837115378606,
+    "plus_realized_shed": 0.4915381163838486,
+    "coef_params_and_shocks": {
+     "R_circ": 0.007,
+     "R_dorm": -0.032,
+     "vt": -0.254,
+     "col_accept": 0.093,
+     "shed_mult": 0.127,
+     "exit_mult": 0.783,
+     "rest_load": 0.019,
+     "homing": -0.033,
+     "k_arrival": -0.013,
+     "k_wake": 0.017,
+     "crowd_k": -0.055,
+     "imm_exh": -0.011,
+     "sp_capacity": -0.002,
+     "sp_perm": 0.122,
+     "shock_inflammation": 0.057,
+     "shock_perm_shift": 0.004,
+     "shock_immune_dip": -0.002,
+     "shock_seed_wave": 0.48,
+     "shock_param_jump": 0.037
+    }
+   },
+   "Cnw_OFF": {
+    "n": 7000,
+    "mcfadden_type_only": 0.041927621491228306,
+    "plus_sampled_params": 0.053819815098104185,
+    "plus_shock_counts": 0.05448181934441165,
+    "plus_realized_shed": 0.721830996251328,
+    "coef_params_and_shocks": {
+     "R_circ": -0.053,
+     "R_dorm": -0.012,
+     "vt": -0.183,
+     "col_accept": 0.086,
+     "shed_mult": 0.164,
+     "exit_mult": 0.53,
+     "rest_load": 0.061,
+     "homing": -0.036,
+     "k_arrival": 0.033,
+     "k_wake": -0.009,
+     "crowd_k": -0.056,
+     "imm_exh": 0.044,
+     "shock_inflammation": 0.032,
+     "shock_perm_shift": -0.022,
+     "shock_immune_dip": 0.033,
+     "shock_seed_wave": 0.0,
+     "shock_param_jump": 0.043
+    }
+   },
+   "Cnw_ON": {
+    "n": 9000,
+    "mcfadden_type_only": 0.049351217205434006,
+    "plus_sampled_params": 0.07074933603754097,
+    "plus_shock_counts": 0.07212497800487294,
+    "plus_realized_shed": 0.6589009842344811,
+    "coef_params_and_shocks": {
+     "R_circ": -0.035,
+     "R_dorm": 0.012,
+     "vt": -0.201,
+     "col_accept": 0.062,
+     "shed_mult": 0.279,
+     "exit_mult": 0.666,
+     "rest_load": 0.078,
+     "homing": -0.007,
+     "k_arrival": -0.01,
+     "k_wake": 0.02,
+     "crowd_k": -0.106,
+     "imm_exh": -0.044,
+     "sp_capacity": 0.009,
+     "sp_perm": 0.126,
+     "shock_inflammation": 0.03,
+     "shock_perm_shift": 0.017,
+     "shock_immune_dip": 0.037,
+     "shock_seed_wave": 0.0,
+     "shock_param_jump": 0.089
+    }
+   }
+  }
+ },
+ "shock_log_rows": 561814
+}
