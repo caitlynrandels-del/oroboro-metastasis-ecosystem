@@ -1,0 +1,100 @@
+[S_inflammation_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0157, 'reservoir_any': 0.017, 'eliminated': 0.0181} t=13s
+[S_inflammation_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0138, 'eliminated': 0.0147} t=22s
+[S_inflammation_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0121, 'eliminated': 0.0127} t=32s
+[S_inflammation_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0108, 'eliminated': 0.0114} t=42s
+[S_inflammation_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0099, 'eliminated': 0.0104} t=52s
+[S_inflammation_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=62s
+[S_inflammation_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=62s
+[S_perm_shift_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0156, 'reservoir_any': 0.0171, 'eliminated': 0.018} t=13s
+[S_perm_shift_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0139, 'eliminated': 0.0147} t=19s
+[S_perm_shift_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0121, 'eliminated': 0.0127} t=26s
+[S_perm_shift_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0109, 'eliminated': 0.0114} t=32s
+[S_perm_shift_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0099, 'eliminated': 0.0104} t=37s
+[S_perm_shift_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=43s
+[S_perm_shift_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=43s
+[S_immune_dip_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0157, 'reservoir_any': 0.017, 'eliminated': 0.0181} t=11s
+[S_immune_dip_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0139, 'eliminated': 0.0147} t=17s
+[S_immune_dip_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0121, 'eliminated': 0.0128} t=23s
+[S_immune_dip_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0109, 'eliminated': 0.0114} t=29s
+[S_immune_dip_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0099, 'eliminated': 0.0104} t=35s
+[S_immune_dip_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0084, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=41s
+[S_immune_dip_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=41s
+[S_seed_wave_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0196, 'reservoir_any': 0.0208, 'eliminated': 0.0216} t=11s
+[S_seed_wave_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0161, 'reservoir_any': 0.0169, 'eliminated': 0.0176} t=18s
+[S_seed_wave_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0139, 'reservoir_any': 0.0147, 'eliminated': 0.0153} t=25s
+[S_seed_wave_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0124, 'reservoir_any': 0.0131, 'eliminated': 0.0137} t=32s
+[S_seed_wave_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0113, 'reservoir_any': 0.0119, 'eliminated': 0.0125} t=38s
+[S_seed_wave_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0104, 'reservoir_any': 0.0111, 'eliminated': 0.0115} t=45s
+[S_seed_wave_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0097, 'reservoir_any': 0.0103, 'eliminated': 0.0108} t=51s
+[S_seed_wave_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.0092, 'reservoir_any': 0.0097, 'eliminated': 0.0102} t=58s
+[S_seed_wave_OFF] seeds/type=2000 runs=10000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0092, 'eliminated': 0.0096} t=64s
+[S_seed_wave_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=64s
+[S_param_jump_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0155, 'reservoir_any': 0.017, 'eliminated': 0.018} t=10s
+[S_param_jump_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0139, 'eliminated': 0.0147} t=16s
+[S_param_jump_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0121, 'eliminated': 0.0128} t=22s
+[S_param_jump_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0109, 'eliminated': 0.0114} t=29s
+[S_param_jump_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0099, 'eliminated': 0.0104} t=39s
+[S_param_jump_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=50s
+[S_param_jump_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=50s
+[Cnw_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.017, 'eliminated': 0.0181} t=21s
+[Cnw_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0138, 'eliminated': 0.0147} t=33s
+[Cnw_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0112, 'reservoir_any': 0.0121, 'eliminated': 0.0127} t=45s
+[Cnw_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0108, 'eliminated': 0.0114} t=56s
+[Cnw_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0099, 'eliminated': 0.0104} t=68s
+[Cnw_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=79s
+[Cnw_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=79s
+[S_inflammation_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=24s
+[S_inflammation_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=37s
+[S_inflammation_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0089, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=49s
+[S_inflammation_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=62s
+[S_inflammation_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0072, 'reservoir_any': 0.0119, 'eliminated': 0.012} t=75s
+[S_inflammation_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=87s
+[S_inflammation_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=100s
+[S_inflammation_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=113s
+[S_inflammation_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=113s
+[S_perm_shift_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0205, 'eliminated': 0.0206} t=24s
+[S_perm_shift_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=34s
+[S_perm_shift_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0089, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=41s
+[S_perm_shift_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0079, 'reservoir_any': 0.013, 'eliminated': 0.0131} t=48s
+[S_perm_shift_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0072, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=55s
+[S_perm_shift_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0066, 'reservoir_any': 0.011, 'eliminated': 0.011} t=62s
+[S_perm_shift_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0062, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=69s
+[S_perm_shift_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=76s
+[S_perm_shift_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=76s
+[S_immune_dip_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=12s
+[S_immune_dip_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0103, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=18s
+[S_immune_dip_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=25s
+[S_immune_dip_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=31s
+[S_immune_dip_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.012} t=38s
+[S_immune_dip_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=44s
+[S_immune_dip_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=51s
+[S_immune_dip_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.006, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=58s
+[S_immune_dip_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=58s
+[S_seed_wave_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.016, 'reservoir_any': 0.0212, 'eliminated': 0.0211} t=13s
+[S_seed_wave_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.013, 'reservoir_any': 0.0173, 'eliminated': 0.0172} t=20s
+[S_seed_wave_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0112, 'reservoir_any': 0.015, 'eliminated': 0.015} t=27s
+[S_seed_wave_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0134, 'eliminated': 0.0134} t=34s
+[S_seed_wave_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0122, 'eliminated': 0.0122} t=41s
+[S_seed_wave_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0084, 'reservoir_any': 0.0113, 'eliminated': 0.0113} t=48s
+[S_seed_wave_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0079, 'reservoir_any': 0.0106, 'eliminated': 0.0106} t=55s
+[S_seed_wave_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0074, 'reservoir_any': 0.01, 'eliminated': 0.01} t=62s
+[S_seed_wave_ON] seeds/type=2000 runs=10000 hw={'overt_any': 0.007, 'reservoir_any': 0.0095, 'eliminated': 0.0095} t=69s
+[S_seed_wave_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=69s
+[S_param_jump_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0205, 'eliminated': 0.0206} t=12s
+[S_param_jump_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=19s
+[S_param_jump_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0089, 'reservoir_any': 0.0145, 'eliminated': 0.0146} t=26s
+[S_param_jump_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.013, 'eliminated': 0.0131} t=33s
+[S_param_jump_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=39s
+[S_param_jump_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.011} t=46s
+[S_param_jump_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=53s
+[S_param_jump_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=59s
+[S_param_jump_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=59s
+[Cnw_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0205, 'eliminated': 0.0206} t=12s
+[Cnw_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=19s
+[Cnw_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0089, 'reservoir_any': 0.0145, 'eliminated': 0.0146} t=26s
+[Cnw_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.013, 'eliminated': 0.013} t=33s
+[Cnw_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=39s
+[Cnw_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.011} t=46s
+[Cnw_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=53s
+[Cnw_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=60s
+[Cnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=60s

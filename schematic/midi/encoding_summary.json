@@ -1,0 +1,90 @@
+[
+ {
+  "name": "C_ON_Prostate_k2",
+  "lineages": [
+   "Prostate"
+  ],
+  "bits_per_month": 13,
+  "distinct_state_words": 11,
+  "state_changes": 13,
+  "silent_months": 100,
+  "notes": 21,
+  "levy_total": 45.9360964357449,
+  "first_note_month": 5,
+  "midi": "C_ON_Prostate_k2.mid"
+ },
+ {
+  "name": "C_ON_ERpBreast_k9",
+  "lineages": [
+   "ER+ Breast"
+  ],
+  "bits_per_month": 13,
+  "distinct_state_words": 13,
+  "state_changes": 13,
+  "silent_months": 104,
+  "notes": 17,
+  "levy_total": 121.18379467778284,
+  "first_note_month": 43,
+  "midi": "C_ON_ERpBreast_k9.mid"
+ },
+ {
+  "name": "C_ON_Lung_k0",
+  "lineages": [
+   "Lung"
+  ],
+  "bits_per_month": 13,
+  "distinct_state_words": 6,
+  "state_changes": 6,
+  "silent_months": 114,
+  "notes": 6,
+  "levy_total": 26.733308596446918,
+  "first_note_month": 20,
+  "midi": "C_ON_Lung_k0.mid"
+ },
+ {
+  "name": "C_ON_Melanoma_k23",
+  "lineages": [
+   "Melanoma"
+  ],
+  "bits_per_month": 13,
+  "distinct_state_words": 7,
+  "state_changes": 7,
+  "silent_months": 116,
+  "notes": 4,
+  "levy_total": 21.45624947264669,
+  "first_note_month": 75,
+  "midi": "C_ON_Melanoma_k23.mid"
+ },
+ {
+  "name": "C_ON_Colorectal_k2",
+  "lineages": [
+   "Colorectal"
+  ],
+  "bits_per_month": 13,
+  "distinct_state_words": 7,
+  "state_changes": 11,
+  "silent_months": 112,
+  "notes": 8,
+  "levy_total": 40.06505141808099,
+  "first_note_month": 81,
+  "midi": "C_ON_Colorectal_k2.mid"
+ },
+ {
+  "name": "D_ON_mixed_k10",
+  "lineages": [
+   "Prostate",
+   "ER+ Breast",
+   "Lung",
+   "Melanoma",
+   "Colorectal"
+  ],
+  "bits_per_month": 22,
+  "distinct_state_words": 27,
+  "state_changes": 29,
+  "silent_months": 93,
+  "notes": 30,
+  "levy_total": 204.4938261655393,
+  "first_note_month": 12,
+  "midi": "D_ON_mixed_k10.mid"
+ }
+]

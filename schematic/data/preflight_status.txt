@@ -1,0 +1,23 @@
+PREFLIGHT PASS: 22/22 checks
+PASS | v4 code+params hash recorded (read-only use) | ff64a98f43c0c9f8
+PASS | update sequence (quick fix/UPDATE ALL/undo/Timestamp/do it again/autocorrect) verified on all 13 arm base sets | 
+PASS | redstone torch self-test: clamps p>1, converts numeric string, rejects NaN | 2 corrections, 1 rejection
+PASS | A_OFF: determinism 0/30 mismatches | 0
+PASS | A_OFF: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | A_OFF: monthly reconciliation failures 0 | 0
+PASS | B_ON: determinism 0/30 mismatches | 0
+PASS | B_ON: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | B_ON: monthly reconciliation failures 0 | 0
+PASS | C_ON: determinism 0/30 mismatches | 0
+PASS | C_ON: whole vs decomposed (K=4) signature 0/30 mismatches | 0
+PASS | C_ON: monthly reconciliation failures 0 | 0
+PASS | D_ON: determinism 0/10 mismatches | 0
+PASS | D_ON: whole vs decomposed (K=4) signature 0/10 mismatches | 0
+PASS | D_ON: monthly reconciliation failures 0 | 0
+PASS | async variant: 20 runs, monthly reconciliation failures 0 | 0
+PASS | A_OFF primary shedding equals v4 baseline on the same seeds | 200/200
+PASS | shocks off -> 0 events | 0
+PASS | shocks on -> mean events/run near 120/24 = 5 | 4.91
+PASS | sponge OFF arms hold no sponge cells | 0
+PASS | MIDI writer (mido) round trip | 
+PASS | v4 directory unchanged during preflight | 
