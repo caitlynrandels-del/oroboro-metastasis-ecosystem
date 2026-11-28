@@ -1,0 +1,12 @@
+
+===== 2026-11-28 15:28:46 MST python3 charts_eco.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+charts ok
+Traceback (most recent call last):
+  File "/workspace/oroboro-metastasis-ecosystem-bio/code/charts_eco.py", line 59, in <module>
+    enc = _j.load(open(os.path.join(HERE, "..", "midi", "encoding_summary.json")))
+                  ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/oroboro-metastasis-ecosystem-bio/code/../midi/encoding_summary.json'
+
+===== 2026-11-28 15:36:48 MST python3 charts_eco.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+charts ok
+piano roll ok

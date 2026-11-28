@@ -1,0 +1,7 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+==> running /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+[oro-job eco-bio 2026-11-28 15:44:51 MST] start; root=/workspace/oroboro-metastasis-ecosystem-bio; stages=['guard', 'zip']; cwd=/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio
+[oro-job eco-bio 2026-11-28 15:44:52 MST] protected dirs (v3, v4, schematic ecosystem, original launcher) unchanged=True
+[oro-job eco-bio 2026-11-28 15:44:52 MST] zip written /workspace/oroboro-metastasis-ecosystem-bio-results.zip files=151 size=16.3 MB
+[oro-job eco-bio 2026-11-28 15:44:52 MST] job finished

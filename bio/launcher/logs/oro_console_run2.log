@@ -1,0 +1,164 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+==> running /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+[oro-job eco-bio 2026-11-28 12:41:16 MST] start; root=/workspace/oroboro-metastasis-ecosystem-bio; stages=['tune', 'preflight', 'runs', 'analyze', 'charts', 'guard']; cwd=/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio
+[oro-job eco-bio 2026-11-28 12:41:16 MST] stage tune: python3 tune_bio.py
+    [tune] init #1 loss=16.050 f_lung=0.5 f_liver=0.6 e_sin=2 e_bbb=0.3 r_lymph=0.3 r_perit=0.2 b_o2=0 g_imm=0.3 a_perm=0.5
+    [tune] lhs #2 loss=29.107 f_lung=0.729 f_liver=0.149 e_sin=1.36 e_bbb=0.948 r_lymph=0.491 r_perit=0.54 b_o2=-1.12 g_imm=-0.507 a_perm=0.114
+    [tune] lhs #3 loss=33.127 f_lung=0.88 f_liver=0.791 e_sin=4.3 e_bbb=0.247 r_lymph=0.145 r_perit=0.424 b_o2=-0.227 g_imm=-0.409 a_perm=0.174
+    [tune] lhs #4 loss=31.720 f_lung=0.756 f_liver=0.843 e_sin=1.86 e_bbb=0.0792 r_lymph=0.724 r_perit=0.555 b_o2=-1.19 g_imm=0.825 a_perm=0.0692
+    [tune] lhs #5 loss=17.791 f_lung=0.157 f_liver=0.139 e_sin=4.74 e_bbb=0.196 r_lymph=0.503 r_perit=0.623 b_o2=-0.805 g_imm=0.151 a_perm=2.61
+    [tune] lhs #6 loss=40.838 f_lung=0.89 f_liver=0.44 e_sin=1.57 e_bbb=0.823 r_lymph=0.308 r_perit=0.145 b_o2=0.691 g_imm=-0.307 a_perm=0.134
+    [tune] lhs #7 loss=22.356 f_lung=0.431 f_liver=0.916 e_sin=0.54 e_bbb=0.334 r_lymph=0.644 r_perit=0.246 b_o2=1.39 g_imm=-0.165 a_perm=0.335
+    [tune] lhs #8 loss=19.433 f_lung=0.203 f_liver=0.243 e_sin=3.34 e_bbb=0.732 r_lymph=0.409 r_perit=0.28 b_o2=-0.63 g_imm=-0.671 a_perm=3.24
+    [tune] lhs #9 loss=21.491 f_lung=0.0764 f_liver=0.889 e_sin=0.496 e_bbb=1.39 r_lymph=0.27 r_perit=0.163 b_o2=-0.5 g_imm=0.547 a_perm=0.516
+    [tune] lhs #10 loss=35.190 f_lung=0.823 f_liver=0.531 e_sin=0.793 e_bbb=0.0609 r_lymph=0.666 r_perit=0.237 b_o2=0.957 g_imm=0.374 a_perm=0.0894
+    [tune] lhs #11 loss=23.511 f_lung=0.693 f_liver=0.591 e_sin=2.27 e_bbb=0.407 r_lymph=0.614 r_perit=0.125 b_o2=0.21 g_imm=0.693 a_perm=1.91
+    [tune] lhs #12 loss=19.319 f_lung=0.375 f_liver=0.942 e_sin=0.976 e_bbb=0.0992 r_lymph=0.362 r_perit=0.195 b_o2=0.822 g_imm=-0.0878 a_perm=0.418
+    [tune] lhs #13 loss=19.328 f_lung=0.31 f_liver=0.867 e_sin=0.724 e_bbb=1.16 r_lymph=0.102 r_perit=0.0762 b_o2=-1.48 g_imm=-0.266 a_perm=0.254
+    [tune] lhs #14 loss=25.408 f_lung=0.576 f_liver=0.214 e_sin=0.303 e_bbb=0.0372 r_lymph=0.194 r_perit=0.0887 b_o2=-0.344 g_imm=0.443 a_perm=0.203
+    [tune] lhs #15 loss=17.577 f_lung=0.499 f_liver=0.947 e_sin=0.368 e_bbb=0.0515 r_lymph=0.109 r_perit=0.621 b_o2=0.0501 g_imm=0.0527 a_perm=2.17
+    [tune] lhs #16 loss=20.431 f_lung=0.292 f_liver=0.489 e_sin=6.02 e_bbb=0.0429 r_lymph=0.256 r_perit=0.468 b_o2=0.327 g_imm=-0.731 a_perm=0.3
+    [tune] lhs #17 loss=21.543 f_lung=0.104 f_liver=0.176 e_sin=6.12 e_bbb=0.0318 r_lymph=0.17 r_perit=0.347 b_o2=0.437 g_imm=-0.145 a_perm=1.34
+    [tune] lhs #18 loss=42.376 f_lung=0.908 f_liver=0.285 e_sin=2.89 e_bbb=0.155 r_lymph=0.0568 r_perit=0.111 b_o2=1.32 g_imm=0.519 a_perm=0.0779
+    [tune] lhs #19 loss=45.979 f_lung=0.862 f_liver=0.738 e_sin=0.438 e_bbb=0.388 r_lymph=0.0694 r_perit=0.0539 b_o2=-0.079 g_imm=0.851 a_perm=0.715
+    [tune] lhs #20 loss=22.445 f_lung=0.543 f_liver=0.327 e_sin=7.37 e_bbb=0.133 r_lymph=0.551 r_perit=0.0632 b_o2=-0.991 g_imm=0.196 a_perm=0.791
+    [tune] lhs #21 loss=29.212 f_lung=0.79 f_liver=0.391 e_sin=1.21 e_bbb=0.0855 r_lymph=0.444 r_perit=0.406 b_o2=1.15 g_imm=0.665 a_perm=0.0566
+    [tune] lhs #22 loss=19.688 f_lung=0.634 f_liver=0.634 e_sin=3.83 e_bbb=0.538 r_lymph=0.217 r_perit=0.701 b_o2=-0.544 g_imm=-0.62 a_perm=3.79
+    [tune] lhs #23 loss=17.711 f_lung=0.224 f_liver=0.817 e_sin=1.08 e_bbb=0.125 r_lymph=0.053 r_perit=0.308 b_o2=1.1 g_imm=0.0486 a_perm=1.45
+    [tune] lhs #24 loss=20.958 f_lung=0.122 f_liver=0.708 e_sin=2.45 e_bbb=0.566 r_lymph=0.0872 r_perit=0.068 b_o2=-1.25 g_imm=-0.563 a_perm=0.584
+    [tune] lhs #25 loss=12.820 f_lung=0.175 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #26 loss=12.957 f_lung=0.279 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #27 loss=12.080 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #28 loss=12.152 f_lung=0.104 f_liver=0.941 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #29 loss=12.079 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #30 loss=13.716 f_lung=0.104 f_liver=0.897 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #31 loss=12.397 f_lung=0.104 f_liver=0.897 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #32 loss=12.109 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #33 loss=13.449 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #34 loss=12.182 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #35 loss=13.759 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.666 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #36 loss=12.813 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.784 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #37 loss=11.834 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #38 loss=13.625 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=1.12 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #39 loss=12.553 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=-0.0754 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #40 loss=11.407 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #41 loss=12.180 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #42 loss=11.546 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #43 loss=12.192 f_lung=0.175 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #44 loss=12.208 f_lung=0.0602 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #45 loss=11.503 f_lung=0.104 f_liver=0.941 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #46 loss=11.179 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #47 loss=12.689 f_lung=0.104 f_liver=0.828 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #48 loss=11.569 f_lung=0.104 f_liver=0.828 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #49 loss=11.331 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #50 loss=12.508 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #51 loss=12.568 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #52 loss=12.797 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #53 loss=11.651 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #54 loss=11.325 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #55 loss=12.982 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #56 loss=11.788 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=-0.0754 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #57 loss=12.358 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=1.5 a_perm=1.06
+    [tune] ps0.6 #58 loss=11.607 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #59 loss=11.959 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #60 loss=11.228 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #61 loss=11.919 f_lung=0.175 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #62 loss=11.980 f_lung=0.0602 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #63 loss=11.407 f_lung=0.104 f_liver=0.897 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #64 loss=10.600 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #65 loss=12.184 f_lung=0.104 f_liver=0.725 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #66 loss=11.063 f_lung=0.104 f_liver=0.725 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #67 loss=10.752 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #68 loss=11.930 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #69 loss=11.989 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #70 loss=12.218 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #71 loss=11.218 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #72 loss=10.683 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #73 loss=12.369 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #74 loss=11.229 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=-0.0754 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #75 loss=11.782 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=1.5 a_perm=1.06
+    [tune] ps0.6 #76 loss=11.012 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #77 loss=11.338 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #78 loss=10.654 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #79 loss=11.320 f_lung=0.175 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #80 loss=11.429 f_lung=0.0602 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #81 loss=11.179 f_lung=0.104 f_liver=0.828 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #82 loss=10.220 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #83 loss=11.791 f_lung=0.104 f_liver=0.591 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #84 loss=10.604 f_lung=0.104 f_liver=0.591 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #85 loss=10.372 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #86 loss=11.549 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #87 loss=11.609 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #88 loss=11.838 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #89 loss=10.755 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #90 loss=10.212 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #91 loss=11.994 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #92 loss=10.846 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=-0.0754 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #93 loss=11.383 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=1.5 a_perm=1.06
+    [tune] ps0.6 #94 loss=10.636 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #95 loss=10.920 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #96 loss=10.251 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #97 loss=10.953 f_lung=0.175 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #98 loss=11.037 f_lung=0.0602 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #99 loss=10.600 f_lung=0.104 f_liver=0.725 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #100 loss=9.938 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #101 loss=11.536 f_lung=0.104 f_liver=0.442 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #102 loss=10.165 f_lung=0.104 f_liver=0.442 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #103 loss=10.090 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #104 loss=11.267 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #105 loss=11.327 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #106 loss=11.556 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #107 loss=10.687 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.666 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #108 loss=9.749 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #109 loss=11.511 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #110 loss=10.418 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=-0.0754 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #111 loss=10.919 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=1.5 a_perm=1.06
+    [tune] ps0.6 #112 loss=10.171 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #113 loss=10.600 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #114 loss=9.719 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #115 loss=10.341 f_lung=0.175 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #116 loss=10.643 f_lung=0.0602 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #117 loss=10.212 f_lung=0.104 f_liver=0.591 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #118 loss=9.164 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #119 loss=10.879 f_lung=0.104 f_liver=0.303 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #120 loss=9.344 f_lung=0.104 f_liver=0.303 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #121 loss=9.317 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #122 loss=10.493 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #123 loss=10.553 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #124 loss=10.782 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #125 loss=9.577 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #126 loss=9.551 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.248 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #127 loss=10.965 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #128 loss=9.799 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=-0.0754 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #129 loss=10.331 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=1.5 a_perm=1.06
+    [tune] ps0.6 #130 loss=9.533 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.301 a_perm=1.06
+    [tune] ps0.6 #131 loss=9.993 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.92
+    [tune] ps0.6 #132 loss=9.203 f_lung=0.104 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=0.579
+    [tune] ps0.6 #133 loss=9.803 f_lung=0.175 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #134 loss=10.020 f_lung=0.0602 f_liver=0.303 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #135 loss=9.749 f_lung=0.104 f_liver=0.442 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #136 loss=8.909 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #137 loss=10.607 f_lung=0.104 f_liver=0.193 e_sin=1.14 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #138 loss=9.047 f_lung=0.104 f_liver=0.193 e_sin=0.342 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #139 loss=9.063 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.496 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #140 loss=10.238 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.149 r_lymph=0.129 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #141 loss=10.298 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.212 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #142 loss=10.527 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.075 r_perit=0.375 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #143 loss=9.177 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.522 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #144 loss=9.164 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.248 b_o2=0.525 g_imm=0.901 a_perm=1.06
+    [tune] ps0.6 #145 loss=10.715 f_lung=0.104 f_liver=0.193 e_sin=0.623 e_bbb=0.272 r_lymph=0.129 r_perit=0.375 b_o2=1.12 g_imm=0.901 a_perm=1.06
+    [tune] rescore loss_train1=8.909 loss_train2=11.823
+    [tune] rescore loss_train1=9.047 loss_train2=13.641
+    [tune] rescore loss_train1=9.063 loss_train2=11.789
+    [tune] rescore loss_train1=9.164 loss_train2=12.057
+    [tune] rescore loss_train1=9.164 loss_train2=12.253
+    [tune] DONE best train loss=8.909 re-eval train=8.909 holdout=10.983 (init guess holdout=14.626) evals=145 t=2519s
+[oro-job eco-bio 2026-11-28 13:23:17 MST] stage tune ok (2520 s)
+[oro-job eco-bio 2026-11-28 13:23:17 MST] stage preflight: python3 preflight.py
+    PASS v4 directory unchanged during preflight
+    FAIL BIO: every sourced organ property has an entry with URL in SOURCES.md missing=['pO2_mmHg.lymph:CARREAU2011_T2_venous', 'pO2_mmHg.peritoneum:CARREAU2011_T2_venous'] proxies/assumptions flagged=8
+    Traceback (most recent call last):
+        open(os.path.join(D, "preflight_status.txt"), "w").write(st + "\n" + "\n".join(f"{'PASS' if ok else 'FAIL'} | {n} | {d}" for n, ok, d in checks) + "\n")
+    TypeError: expected str, bytes or os.PathLike object, not ndarray
+[oro-job eco-bio 2026-11-28 13:24:47 MST] stage preflight FAILED rc=1; see /workspace/oroboro-metastasis-ecosystem-bio/launcher/logs/eco-bio_preflight.log

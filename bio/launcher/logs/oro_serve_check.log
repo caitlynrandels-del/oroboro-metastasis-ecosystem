@@ -1,0 +1,11 @@
+==> HTML app
+    using existing /workspace/oroboro-metastasis-ecosystem-bio/viewer/index.html
+    serve dir: /workspace/oroboro-metastasis-ecosystem-bio/viewer
+    url:       http://127.0.0.1:8765/
+box-chrome: the ungoogled-flags marker is present but google-chrome-stable has no ReducedSystemInfo, SpoofWebGLInfo or SetIpv6ProbeFalse; launching without them
+==> serving (Ctrl-C to stop)
+127.0.0.1 - - [28/Nov/2026 22:42:45] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [28/Nov/2026 22:42:45] code 404, message File not found
+127.0.0.1 - - [28/Nov/2026 22:42:45] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [28/Nov/2026 22:42:46] "GET /index.html HTTP/1.1" 200 -
+200 79772

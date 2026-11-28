@@ -1,0 +1,254 @@
+[
+ {
+  "name": "carpet_CC_ON_Lung_k0",
+  "alpha": 0.7853981633974483,
+  "wavelengths_on_carpet": 3.0,
+  "organs": {
+   "lung": {
+    "beat": {
+     "mean_hz": 14.451481729693075,
+     "notes": [
+      53,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    "wave": {
+     "mean_hz": 4.817160576564358,
+     "notes": [
+      34,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   },
+   "brain": {
+    "beat": {
+     "mean_hz": 36.619160950984465,
+     "notes": [
+      68,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+     ]
+    },
+    "wave": {
+     "mean_hz": 12.206386983661487,
+     "notes": [
+      49,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56
+     ]
+    }
+   }
+  },
+  "midi": "carpet_CC_ON_Lung_k0.mid",
+  "wave_lock_onsets": 0,
+  "tether_lock_onsets": 24,
+  "sweep_months": 1
+ },
+ {
+  "name": "carpet_CC_ON_Colorectal_k2",
+  "alpha": 0.7853981633974483,
+  "wavelengths_on_carpet": 3.0,
+  "organs": {
+   "lung": {
+    "beat": {
+     "mean_hz": 13.747858977894111,
+     "notes": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    },
+    "wave": {
+     "mean_hz": 4.582619659298037,
+     "notes": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   },
+   "brain": {
+    "beat": {
+     "mean_hz": 40.290451740905034,
+     "notes": [
+      74,
+      75,
+      76,
+      77
+     ]
+    },
+    "wave": {
+     "mean_hz": 13.430150580301678,
+     "notes": [
+      55,
+      56,
+      57,
+      58
+     ]
+    }
+   }
+  },
+  "midi": "carpet_CC_ON_Colorectal_k2.mid",
+  "wave_lock_onsets": 0,
+  "tether_lock_onsets": 0,
+  "sweep_months": 2
+ },
+ {
+  "name": "carpet_CCcut_OFF_Lung_k0",
+  "alpha": 0.7853981633974483,
+  "wavelengths_on_carpet": 3.0,
+  "organs": {
+   "lung": {
+    "beat": {
+     "mean_hz": 14.458650157579399,
+     "notes": [
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+     ]
+    },
+    "wave": {
+     "mean_hz": 4.819550052526466,
+     "notes": [
+      33,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42
+     ]
+    }
+   },
+   "brain": {
+    "beat": {
+     "mean_hz": 36.622888250920276,
+     "notes": [
+      68,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+     ]
+    },
+    "wave": {
+     "mean_hz": 12.207629416973429,
+     "notes": [
+      49,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ]
+    }
+   }
+  },
+  "midi": "carpet_CCcut_OFF_Lung_k0.mid",
+  "wave_lock_onsets": 0,
+  "tether_lock_onsets": 0,
+  "sweep_months": 1
+ },
+ {
+  "name": "carpet_CCcut_OFF_Colorectal_k2",
+  "alpha": 0.7853981633974483,
+  "wavelengths_on_carpet": 3.0,
+  "organs": {
+   "lung": {
+    "beat": {
+     "mean_hz": 13.76035873951987,
+     "notes": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60
+     ]
+    },
+    "wave": {
+     "mean_hz": 4.586786246506623,
+     "notes": [
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+     ]
+    }
+   },
+   "brain": {
+    "beat": {
+     "mean_hz": 40.276724162528645,
+     "notes": [
+      74,
+      75,
+      76,
+      77
+     ]
+    },
+    "wave": {
+     "mean_hz": 13.42557472084288,
+     "notes": [
+      55,
+      56,
+      57,
+      58
+     ]
+    }
+   }
+  },
+  "midi": "carpet_CCcut_OFF_Colorectal_k2.mid",
+  "wave_lock_onsets": 0,
+  "tether_lock_onsets": 0,
+  "sweep_months": 5
+ }
+]

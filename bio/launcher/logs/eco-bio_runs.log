@@ -1,0 +1,280 @@
+
+===== 2026-11-28 13:44:48 MST python3 run_eco.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+[A_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0161, 'reservoir_any': 0.0166, 'eliminated': 0.0183} t=19s
+[A_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0133, 'reservoir_any': 0.0134, 'eliminated': 0.0149} t=29s
+[A_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0115, 'reservoir_any': 0.0117, 'eliminated': 0.0129} t=39s
+[A_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0103, 'reservoir_any': 0.0105, 'eliminated': 0.0116} t=50s
+[A_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0094, 'reservoir_any': 0.0096, 'eliminated': 0.0106} t=60s
+[A_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0088, 'eliminated': 0.0098} t=71s
+[A_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=71s
+[A_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0142, 'reservoir_any': 0.0205, 'eliminated': 0.0205} t=20s
+[A_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0116, 'reservoir_any': 0.0167, 'eliminated': 0.0167} t=31s
+[A_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0101, 'reservoir_any': 0.0145, 'eliminated': 0.0145} t=43s
+[A_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0091, 'reservoir_any': 0.013, 'eliminated': 0.013} t=55s
+[A_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0118, 'eliminated': 0.0119} t=65s
+[A_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0076, 'reservoir_any': 0.011, 'eliminated': 0.011} t=76s
+[A_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0071, 'reservoir_any': 0.0102, 'eliminated': 0.0103} t=87s
+[A_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0067, 'reservoir_any': 0.0096, 'eliminated': 0.0097} t=98s
+[A_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=98s
+[Alag_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0162, 'reservoir_any': 0.0182, 'eliminated': 0.0193} t=19s
+[Alag_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0132, 'reservoir_any': 0.0148, 'eliminated': 0.0156} t=30s
+[Alag_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0115, 'reservoir_any': 0.0129, 'eliminated': 0.0136} t=41s
+[Alag_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0103, 'reservoir_any': 0.0115, 'eliminated': 0.0122} t=52s
+[Alag_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0094, 'reservoir_any': 0.0106, 'eliminated': 0.0111} t=63s
+[Alag_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0086, 'reservoir_any': 0.0097, 'eliminated': 0.0103} t=73s
+[Alag_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0081, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=83s
+[Alag_OFF] DONE stop=precision seeds/type=1600 rows=8000 verify_bad=0/15 runtime=84s
+[B_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.017, 'eliminated': 0.018} t=22s
+[B_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0138, 'eliminated': 0.0147} t=34s
+[B_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0113, 'reservoir_any': 0.012, 'eliminated': 0.0127} t=47s
+[B_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0101, 'reservoir_any': 0.0108, 'eliminated': 0.0114} t=59s
+[B_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=71s
+[B_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0085, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=84s
+[B_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=84s
+[B_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0205, 'eliminated': 0.0206} t=25s
+[B_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0106, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=38s
+[B_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0093, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=52s
+[B_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=66s
+[B_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0075, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=79s
+[B_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0069, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=92s
+[B_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0065, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=105s
+[B_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0061, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=118s
+[B_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=119s
+[C0_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0157, 'reservoir_any': 0.0168, 'eliminated': 0.0179} t=24s
+[C0_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0136, 'eliminated': 0.0146} t=37s
+[C0_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.012, 'eliminated': 0.0127} t=50s
+[C0_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0107, 'eliminated': 0.0113} t=62s
+[C0_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=74s
+[C0_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.009, 'eliminated': 0.0096} t=86s
+[C0_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=86s
+[C0_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.013, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=24s
+[C0_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=36s
+[C0_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=49s
+[C0_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=62s
+[C0_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=74s
+[C0_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=86s
+[C0_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0062, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=109s
+[C0_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=134s
+[C0_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=134s
+[C_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0196, 'reservoir_any': 0.0206, 'eliminated': 0.0216} t=44s
+[C_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0159, 'reservoir_any': 0.0168, 'eliminated': 0.0176} t=66s
+[C_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0137, 'reservoir_any': 0.0146, 'eliminated': 0.0152} t=89s
+[C_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0123, 'reservoir_any': 0.0131, 'eliminated': 0.0136} t=112s
+[C_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0112, 'reservoir_any': 0.0119, 'eliminated': 0.0124} t=135s
+[C_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0103, 'reservoir_any': 0.011, 'eliminated': 0.0115} t=158s
+[C_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0097, 'reservoir_any': 0.0103, 'eliminated': 0.0108} t=181s
+[C_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0097, 'eliminated': 0.0101} t=202s
+[C_OFF] seeds/type=2000 runs=10000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0092, 'eliminated': 0.0096} t=224s
+[C_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=225s
+[C_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.0212, 'eliminated': 0.0212} t=44s
+[C_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0174, 'eliminated': 0.0174} t=69s
+[C_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0151, 'eliminated': 0.015} t=93s
+[C_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0134, 'eliminated': 0.0134} t=117s
+[C_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0092, 'reservoir_any': 0.0123, 'eliminated': 0.0122} t=140s
+[C_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0084, 'reservoir_any': 0.0114, 'eliminated': 0.0114} t=164s
+[C_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0079, 'reservoir_any': 0.0106, 'eliminated': 0.0106} t=188s
+[C_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0075, 'reservoir_any': 0.01, 'eliminated': 0.01} t=210s
+[C_ON] seeds/type=2000 runs=10000 hw={'overt_any': 0.0071, 'reservoir_any': 0.0095, 'eliminated': 0.0095} t=232s
+[C_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=233s
+[Cas_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0195, 'reservoir_any': 0.0206, 'eliminated': 0.0216} t=59s
+[Cas_OFF] DONE stop=fixed seeds/type=400 rows=2000 verify_bad=0/0 runtime=59s
+[Cas_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0157, 'reservoir_any': 0.0213, 'eliminated': 0.0212} t=66s
+[Cas_ON] DONE stop=fixed seeds/type=400 rows=2000 verify_bad=0/0 runtime=66s
+[D_OFF] seeds/type=400 runs=400 hw={'overt_any': 0.0179, 'reservoir_any': 0.0197, 'eliminated': 0.0207} t=11s
+[D_OFF] seeds/type=600 runs=600 hw={'overt_any': 0.0146, 'reservoir_any': 0.016, 'eliminated': 0.0169} t=17s
+[D_OFF] seeds/type=800 runs=800 hw={'overt_any': 0.0128, 'reservoir_any': 0.0139, 'eliminated': 0.0146} t=22s
+[D_OFF] seeds/type=1000 runs=1000 hw={'overt_any': 0.0114, 'reservoir_any': 0.0124, 'eliminated': 0.0131} t=28s
+[D_OFF] seeds/type=1200 runs=1200 hw={'overt_any': 0.0104, 'reservoir_any': 0.0113, 'eliminated': 0.0119} t=33s
+[D_OFF] seeds/type=1400 runs=1400 hw={'overt_any': 0.0096, 'reservoir_any': 0.0104, 'eliminated': 0.011} t=39s
+[D_OFF] seeds/type=1600 runs=1600 hw={'overt_any': 0.009, 'reservoir_any': 0.0097, 'eliminated': 0.0103} t=44s
+[D_OFF] seeds/type=1800 runs=1800 hw={'overt_any': 0.0085, 'reservoir_any': 0.0092, 'eliminated': 0.0097} t=50s
+[D_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=50s
+[D_ON] seeds/type=400 runs=400 hw={'overt_any': 0.0146, 'reservoir_any': 0.0216, 'eliminated': 0.0217} t=12s
+[D_ON] seeds/type=600 runs=600 hw={'overt_any': 0.0118, 'reservoir_any': 0.0176, 'eliminated': 0.0176} t=17s
+[D_ON] seeds/type=800 runs=800 hw={'overt_any': 0.0103, 'reservoir_any': 0.0152, 'eliminated': 0.0153} t=23s
+[D_ON] seeds/type=1000 runs=1000 hw={'overt_any': 0.0092, 'reservoir_any': 0.0136, 'eliminated': 0.0137} t=30s
+[D_ON] seeds/type=1200 runs=1200 hw={'overt_any': 0.0084, 'reservoir_any': 0.0125, 'eliminated': 0.0125} t=36s
+[D_ON] seeds/type=1400 runs=1400 hw={'overt_any': 0.0077, 'reservoir_any': 0.0115, 'eliminated': 0.0116} t=43s
+[D_ON] seeds/type=1600 runs=1600 hw={'overt_any': 0.0072, 'reservoir_any': 0.0108, 'eliminated': 0.0108} t=49s
+[D_ON] seeds/type=1800 runs=1800 hw={'overt_any': 0.0068, 'reservoir_any': 0.0102, 'eliminated': 0.0102} t=54s
+[D_ON] seeds/type=2000 runs=2000 hw={'overt_any': 0.0064, 'reservoir_any': 0.0096, 'eliminated': 0.0097} t=60s
+[D_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/3 runtime=61s
+[S_inflammation_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0157, 'reservoir_any': 0.0168, 'eliminated': 0.0179} t=40s
+[S_inflammation_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0136, 'eliminated': 0.0146} t=59s
+[S_inflammation_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0119, 'eliminated': 0.0127} t=78s
+[S_inflammation_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0107, 'eliminated': 0.0113} t=98s
+[S_inflammation_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=117s
+[S_inflammation_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.009, 'eliminated': 0.0096} t=136s
+[S_inflammation_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=136s
+[S_perm_shift_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0156, 'reservoir_any': 0.0169, 'eliminated': 0.0179} t=36s
+[S_perm_shift_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0137, 'eliminated': 0.0146} t=54s
+[S_perm_shift_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.012, 'eliminated': 0.0126} t=74s
+[S_perm_shift_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0108, 'eliminated': 0.0113} t=93s
+[S_perm_shift_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0103} t=111s
+[S_perm_shift_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.009, 'eliminated': 0.0096} t=129s
+[S_perm_shift_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=129s
+[S_immune_dip_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.0168, 'eliminated': 0.018} t=35s
+[S_immune_dip_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0137, 'eliminated': 0.0146} t=54s
+[S_immune_dip_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.012, 'eliminated': 0.0127} t=73s
+[S_immune_dip_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0108, 'eliminated': 0.0114} t=93s
+[S_immune_dip_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=113s
+[S_immune_dip_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=133s
+[S_immune_dip_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=133s
+[S_seed_wave_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0196, 'reservoir_any': 0.0206, 'eliminated': 0.0215} t=38s
+[S_seed_wave_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.016, 'reservoir_any': 0.0167, 'eliminated': 0.0176} t=53s
+[S_seed_wave_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0139, 'reservoir_any': 0.0145, 'eliminated': 0.0152} t=64s
+[S_seed_wave_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0124, 'reservoir_any': 0.013, 'eliminated': 0.0136} t=76s
+[S_seed_wave_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0112, 'reservoir_any': 0.0118, 'eliminated': 0.0124} t=87s
+[S_seed_wave_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0104, 'reservoir_any': 0.011, 'eliminated': 0.0115} t=98s
+[S_seed_wave_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0097, 'reservoir_any': 0.0103, 'eliminated': 0.0108} t=110s
+[S_seed_wave_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.0092, 'reservoir_any': 0.0097, 'eliminated': 0.0101} t=121s
+[S_seed_wave_OFF] seeds/type=2000 runs=10000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0092, 'eliminated': 0.0096} t=133s
+[S_seed_wave_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=133s
+[S_param_jump_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0155, 'reservoir_any': 0.0168, 'eliminated': 0.0179} t=18s
+[S_param_jump_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0126, 'reservoir_any': 0.0137, 'eliminated': 0.0146} t=29s
+[S_param_jump_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.011, 'reservoir_any': 0.012, 'eliminated': 0.0127} t=39s
+[S_param_jump_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0098, 'reservoir_any': 0.0108, 'eliminated': 0.0113} t=50s
+[S_param_jump_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=60s
+[S_param_jump_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0082, 'reservoir_any': 0.009, 'eliminated': 0.0096} t=71s
+[S_param_jump_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=71s
+[Cnw_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.0169, 'eliminated': 0.018} t=19s
+[Cnw_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0137, 'eliminated': 0.0146} t=30s
+[Cnw_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0111, 'reservoir_any': 0.012, 'eliminated': 0.0127} t=41s
+[Cnw_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0108, 'eliminated': 0.0114} t=53s
+[Cnw_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0103} t=64s
+[Cnw_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0083, 'reservoir_any': 0.009, 'eliminated': 0.0095} t=75s
+[Cnw_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=75s
+[S_inflammation_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.013, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=21s
+[S_inflammation_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=34s
+[S_inflammation_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=45s
+[S_inflammation_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=57s
+[S_inflammation_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=69s
+[S_inflammation_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=81s
+[S_inflammation_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0062, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=93s
+[S_inflammation_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=105s
+[S_inflammation_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=105s
+[S_perm_shift_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0129, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=21s
+[S_perm_shift_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=33s
+[S_perm_shift_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=45s
+[S_perm_shift_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.013, 'eliminated': 0.0131} t=57s
+[S_perm_shift_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=69s
+[S_perm_shift_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0066, 'reservoir_any': 0.011, 'eliminated': 0.011} t=80s
+[S_perm_shift_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0062, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=92s
+[S_perm_shift_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=104s
+[S_perm_shift_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=104s
+[S_immune_dip_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.013, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=20s
+[S_immune_dip_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0103, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=32s
+[S_immune_dip_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0146, 'eliminated': 0.0146} t=44s
+[S_immune_dip_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0081, 'reservoir_any': 0.0131, 'eliminated': 0.0131} t=55s
+[S_immune_dip_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.012} t=67s
+[S_immune_dip_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.0111} t=79s
+[S_immune_dip_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=91s
+[S_immune_dip_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=103s
+[S_immune_dip_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=104s
+[S_seed_wave_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0158, 'reservoir_any': 0.0212, 'eliminated': 0.0211} t=22s
+[S_seed_wave_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0128, 'reservoir_any': 0.0173, 'eliminated': 0.0173} t=34s
+[S_seed_wave_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0112, 'reservoir_any': 0.015, 'eliminated': 0.015} t=46s
+[S_seed_wave_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.01, 'reservoir_any': 0.0134, 'eliminated': 0.0134} t=59s
+[S_seed_wave_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0091, 'reservoir_any': 0.0123, 'eliminated': 0.0122} t=71s
+[S_seed_wave_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0084, 'reservoir_any': 0.0114, 'eliminated': 0.0113} t=83s
+[S_seed_wave_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0079, 'reservoir_any': 0.0106, 'eliminated': 0.0106} t=95s
+[S_seed_wave_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0074, 'reservoir_any': 0.01, 'eliminated': 0.01} t=107s
+[S_seed_wave_ON] seeds/type=2000 runs=10000 hw={'overt_any': 0.007, 'reservoir_any': 0.0095, 'eliminated': 0.0095} t=119s
+[S_seed_wave_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=120s
+[S_param_jump_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0206, 'eliminated': 0.0206} t=20s
+[S_param_jump_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0168, 'eliminated': 0.0168} t=32s
+[S_param_jump_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0089, 'reservoir_any': 0.0145, 'eliminated': 0.0146} t=43s
+[S_param_jump_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.008, 'reservoir_any': 0.013, 'eliminated': 0.013} t=55s
+[S_param_jump_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=67s
+[S_param_jump_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0066, 'reservoir_any': 0.011, 'eliminated': 0.011} t=79s
+[S_param_jump_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0062, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=91s
+[S_param_jump_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=103s
+[S_param_jump_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=103s
+[Cnw_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0127, 'reservoir_any': 0.0205, 'eliminated': 0.0206} t=23s
+[Cnw_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0167, 'eliminated': 0.0168} t=35s
+[Cnw_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.009, 'reservoir_any': 0.0145, 'eliminated': 0.0146} t=48s
+[Cnw_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0081, 'reservoir_any': 0.013, 'eliminated': 0.013} t=60s
+[Cnw_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0073, 'reservoir_any': 0.0119, 'eliminated': 0.0119} t=72s
+[Cnw_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0067, 'reservoir_any': 0.011, 'eliminated': 0.011} t=84s
+[Cnw_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0063, 'reservoir_any': 0.0103, 'eliminated': 0.0103} t=96s
+[Cnw_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0059, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=109s
+[Cnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=109s
+[Dnw_OFF] seeds/type=400 runs=400 hw={'overt_any': 0.0167, 'reservoir_any': 0.0185, 'eliminated': 0.0195} t=6s
+[Dnw_OFF] seeds/type=600 runs=600 hw={'overt_any': 0.0136, 'reservoir_any': 0.015, 'eliminated': 0.0158} t=9s
+[Dnw_OFF] seeds/type=800 runs=800 hw={'overt_any': 0.0119, 'reservoir_any': 0.0131, 'eliminated': 0.0138} t=12s
+[Dnw_OFF] seeds/type=1000 runs=1000 hw={'overt_any': 0.0107, 'reservoir_any': 0.0117, 'eliminated': 0.0124} t=14s
+[Dnw_OFF] seeds/type=1200 runs=1200 hw={'overt_any': 0.0098, 'reservoir_any': 0.0107, 'eliminated': 0.0113} t=17s
+[Dnw_OFF] seeds/type=1400 runs=1400 hw={'overt_any': 0.009, 'reservoir_any': 0.0098, 'eliminated': 0.0104} t=20s
+[Dnw_OFF] seeds/type=1600 runs=1600 hw={'overt_any': 0.0084, 'reservoir_any': 0.0092, 'eliminated': 0.0097} t=23s
+[Dnw_OFF] DONE stop=precision seeds/type=1600 rows=8000 verify_bad=0/3 runtime=23s
+[Dnw_ON] seeds/type=400 runs=400 hw={'overt_any': 0.0135, 'reservoir_any': 0.0206, 'eliminated': 0.0207} t=6s
+[Dnw_ON] seeds/type=600 runs=600 hw={'overt_any': 0.0111, 'reservoir_any': 0.0169, 'eliminated': 0.0169} t=10s
+[Dnw_ON] seeds/type=800 runs=800 hw={'overt_any': 0.0097, 'reservoir_any': 0.0147, 'eliminated': 0.0147} t=13s
+[Dnw_ON] seeds/type=1000 runs=1000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0132, 'eliminated': 0.0132} t=16s
+[Dnw_ON] seeds/type=1200 runs=1200 hw={'overt_any': 0.0079, 'reservoir_any': 0.012, 'eliminated': 0.0121} t=19s
+[Dnw_ON] seeds/type=1400 runs=1400 hw={'overt_any': 0.0073, 'reservoir_any': 0.0111, 'eliminated': 0.0112} t=22s
+[Dnw_ON] seeds/type=1600 runs=1600 hw={'overt_any': 0.0068, 'reservoir_any': 0.0104, 'eliminated': 0.0104} t=25s
+[Dnw_ON] seeds/type=1800 runs=1800 hw={'overt_any': 0.0064, 'reservoir_any': 0.0098, 'eliminated': 0.0098} t=28s
+[Dnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=28s
+[CC_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0187, 'reservoir_any': 0.0199, 'eliminated': 0.0212} t=76s
+[CC_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0152, 'reservoir_any': 0.0163, 'eliminated': 0.0173} t=119s
+[CC_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0132, 'reservoir_any': 0.0142, 'eliminated': 0.015} t=163s
+[CC_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0118, 'reservoir_any': 0.0127, 'eliminated': 0.0134} t=209s
+[CC_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0108, 'reservoir_any': 0.0116, 'eliminated': 0.0122} t=260s
+[CC_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.01, 'reservoir_any': 0.0107, 'eliminated': 0.0113} t=307s
+[CC_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0093, 'reservoir_any': 0.01, 'eliminated': 0.0106} t=350s
+[CC_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.0088, 'reservoir_any': 0.0094, 'eliminated': 0.01} t=393s
+[CC_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=394s
+[CCnw_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0149, 'reservoir_any': 0.0158, 'eliminated': 0.017} t=74s
+[CCnw_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0121, 'reservoir_any': 0.013, 'eliminated': 0.0139} t=115s
+[CCnw_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0106, 'reservoir_any': 0.0114, 'eliminated': 0.0121} t=156s
+[CCnw_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0094, 'reservoir_any': 0.0103, 'eliminated': 0.0109} t=197s
+[CCnw_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0086, 'reservoir_any': 0.0093, 'eliminated': 0.0099} t=239s
+[CCnw_OFF] DONE stop=precision seeds/type=1200 rows=6000 verify_bad=0/15 runtime=239s
+[CC_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0151, 'reservoir_any': 0.0217, 'eliminated': 0.0216} t=75s
+[CC_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0122, 'reservoir_any': 0.0177, 'eliminated': 0.0177} t=117s
+[CC_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0106, 'reservoir_any': 0.0153, 'eliminated': 0.0153} t=160s
+[CC_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0096, 'reservoir_any': 0.0137, 'eliminated': 0.0137} t=205s
+[CC_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0088, 'reservoir_any': 0.0125, 'eliminated': 0.0125} t=250s
+[CC_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0081, 'reservoir_any': 0.0116, 'eliminated': 0.0116} t=294s
+[CC_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0076, 'reservoir_any': 0.0108, 'eliminated': 0.0108} t=336s
+[CC_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0072, 'reservoir_any': 0.0102, 'eliminated': 0.0102} t=379s
+[CC_ON] seeds/type=2000 runs=10000 hw={'overt_any': 0.0068, 'reservoir_any': 0.0097, 'eliminated': 0.0097} t=422s
+[CC_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=423s
+[CCnw_ON] seeds/type=400 runs=2000 hw={'overt_any': 0.0122, 'reservoir_any': 0.0201, 'eliminated': 0.0202} t=75s
+[CCnw_ON] seeds/type=600 runs=3000 hw={'overt_any': 0.0098, 'reservoir_any': 0.0163, 'eliminated': 0.0164} t=119s
+[CCnw_ON] seeds/type=800 runs=4000 hw={'overt_any': 0.0087, 'reservoir_any': 0.0142, 'eliminated': 0.0142} t=161s
+[CCnw_ON] seeds/type=1000 runs=5000 hw={'overt_any': 0.0079, 'reservoir_any': 0.0127, 'eliminated': 0.0128} t=500s
+[CCnw_ON] seeds/type=1200 runs=6000 hw={'overt_any': 0.0071, 'reservoir_any': 0.0117, 'eliminated': 0.0117} t=543s
+[CCnw_ON] seeds/type=1400 runs=7000 hw={'overt_any': 0.0065, 'reservoir_any': 0.0108, 'eliminated': 0.0108} t=587s
+[CCnw_ON] seeds/type=1600 runs=8000 hw={'overt_any': 0.0061, 'reservoir_any': 0.0101, 'eliminated': 0.0101} t=630s
+[CCnw_ON] seeds/type=1800 runs=9000 hw={'overt_any': 0.0058, 'reservoir_any': 0.0095, 'eliminated': 0.0095} t=673s
+[CCnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=674s
+[CCcut_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0193, 'reservoir_any': 0.0205, 'eliminated': 0.0215} t=77s
+[CCcut_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0156, 'reservoir_any': 0.0167, 'eliminated': 0.0175} t=120s
+[CCcut_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0135, 'reservoir_any': 0.0145, 'eliminated': 0.0152} t=163s
+[CCcut_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0121, 'reservoir_any': 0.013, 'eliminated': 0.0136} t=626s
+[CCcut_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0118, 'eliminated': 0.0124} t=669s
+[CCcut_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0102, 'reservoir_any': 0.0109, 'eliminated': 0.0114} t=711s
+[CCcut_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0096, 'reservoir_any': 0.0102, 'eliminated': 0.0107} t=755s
+[CCcut_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.009, 'reservoir_any': 0.0096, 'eliminated': 0.0101} t=799s
+[CCcut_OFF] seeds/type=2000 runs=10000 hw={'overt_any': 0.0086, 'reservoir_any': 0.0091, 'eliminated': 0.0096} t=844s
+[CCcut_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=844s
+[CCnoT_OFF] seeds/type=400 runs=2000 hw={'overt_any': 0.0188, 'reservoir_any': 0.02, 'eliminated': 0.0212} t=74s
+[CCnoT_OFF] seeds/type=600 runs=3000 hw={'overt_any': 0.0152, 'reservoir_any': 0.0163, 'eliminated': 0.0172} t=116s
+[CCnoT_OFF] seeds/type=800 runs=4000 hw={'overt_any': 0.0132, 'reservoir_any': 0.0142, 'eliminated': 0.015} t=433s
+[CCnoT_OFF] seeds/type=1000 runs=5000 hw={'overt_any': 0.0118, 'reservoir_any': 0.0128, 'eliminated': 0.0134} t=477s
+[CCnoT_OFF] seeds/type=1200 runs=6000 hw={'overt_any': 0.0108, 'reservoir_any': 0.0116, 'eliminated': 0.0122} t=522s
+[CCnoT_OFF] seeds/type=1400 runs=7000 hw={'overt_any': 0.0099, 'reservoir_any': 0.0107, 'eliminated': 0.0113} t=565s
+[CCnoT_OFF] seeds/type=1600 runs=8000 hw={'overt_any': 0.0093, 'reservoir_any': 0.01, 'eliminated': 0.0106} t=608s
+[CCnoT_OFF] seeds/type=1800 runs=9000 hw={'overt_any': 0.0088, 'reservoir_any': 0.0094, 'eliminated': 0.01} t=650s
+[CCnoT_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=651s
+[DCC_OFF] seeds/type=400 runs=400 hw={'overt_any': 0.0174, 'reservoir_any': 0.0192, 'eliminated': 0.0204} t=16s
+[DCC_OFF] seeds/type=600 runs=600 hw={'overt_any': 0.0141, 'reservoir_any': 0.0156, 'eliminated': 0.0165} t=24s
+[DCC_OFF] seeds/type=800 runs=800 hw={'overt_any': 0.0124, 'reservoir_any': 0.0135, 'eliminated': 0.0143} t=32s
+[DCC_OFF] seeds/type=1000 runs=1000 hw={'overt_any': 0.0111, 'reservoir_any': 0.0121, 'eliminated': 0.0128} t=40s
+[DCC_OFF] seeds/type=1200 runs=1200 hw={'overt_any': 0.0102, 'reservoir_any': 0.011, 'eliminated': 0.0117} t=48s
+[DCC_OFF] seeds/type=1400 runs=1400 hw={'overt_any': 0.0094, 'reservoir_any': 0.0101, 'eliminated': 0.0108} t=56s
+[DCC_OFF] seeds/type=1600 runs=1600 hw={'overt_any': 0.0088, 'reservoir_any': 0.0095, 'eliminated': 0.0101} t=63s
+[DCC_OFF] seeds/type=1800 runs=1800 hw={'overt_any': 0.0083, 'reservoir_any': 0.0089, 'eliminated': 0.0095} t=71s
+[DCC_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=71s

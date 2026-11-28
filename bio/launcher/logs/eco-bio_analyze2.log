@@ -1,0 +1,366 @@
+
+===== 2026-11-28 15:27:21 MST python3 analyze_eco2.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+     arm  organ_groups_ge5  ce_ratio_median  ce_ratio_q25  ce_ratio_q75  frac_groups_clustered  dbscan_clusters  frac_cells_in_clusters  clusters_multi_lineage  clusters_multi_clone
+0  A_OFF                94            1.040         0.912         1.161                  0.117                2                   0.008                       0                     2
+1   A_ON                74            0.969         0.843         1.130                  0.189                0                   0.000                       0                     0
+2  B_OFF               226            0.826         0.699         0.958                  0.469               46                   0.062                       0                    46
+3   B_ON                81            0.858         0.744         0.992                  0.333               11                   0.054                       0                    11
+4  C_OFF               312            0.813         0.659         0.967                  0.471               89                   0.098                       0                    89
+5   C_ON               118            0.824         0.734         0.951                  0.415               11                   0.037                       0                    11
+6  D_OFF               289            0.804         0.672         0.957                  0.488              109                   0.100                      33                   109
+7   D_ON               149            0.853         0.667         1.005                  0.389               32                   0.078                      12                    32
+silhouette {2: 0.47593443335693125, 3: 0.4573649616693965, 4: 0.3131225585240614, 5: 0.29995408110275573, 6: 0.2396484834309391}
+   regime      n  dorm_m60  dorm_m120  overt_m120  sponge_m120  circ_m120  share_A_OFF  share_A_ON  share_B_OFF  share_B_ON  share_C_OFF  share_C_ON
+0       0  22549     0.114      0.285       0.168        0.498      0.604        0.746       0.755        0.741       0.781        0.808       0.846
+1       1   5839     1.933      4.074       2.710        1.809      5.278        0.254       0.245        0.259       0.219        0.192       0.154
+                   arm   runs  membrane_closed_12mo  sponge_saturated_12mo  hardcap_any  sponge_locked_store  niche_closed_12mo  frozen_dormant_pool  zero_var_live_edge  medium_edge_zero_var_late  recon_fail_runs  recon_checks  torch_corrections
+0                A_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0000               0.0241              0.0289                     0.0000                0        840000                  0
+1                 A_ON   9000                0.0000                 0.0000       0.0000               0.0029             0.0000               0.0200              0.0221                     0.0000                0       1080000                  0
+2             Alag_OFF   8000                0.0000                 0.0000       0.0000               0.0000             0.0000               0.0469              0.0540                     0.0000                0        960000                  0
+3                B_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0191               0.0229              0.0273                     0.0000                0        840000                  0
+4                 B_ON   9000                0.0000                 0.0000       0.0000               0.0127             0.0132               0.0170              0.0179                     0.0000                0       1080000                  0
+5               C0_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0219               0.0241              0.0301                     0.0000                0        840000                  0
+6                C0_ON   9000                0.0002                 0.0010       0.0001               0.0141             0.0189               0.0169              0.0180                     0.0000                0       1080000                  0
+7               CC_OFF   9000                0.0000                 0.0000       0.0000               0.0000             0.0222               0.0539              0.0618                     0.0012                0       1080000                245
+8                CC_ON  10000                0.0001                 0.0006       0.0000               0.0300             0.0175               0.0477              0.0503                     0.0006                0       1200000                271
+9            CCcut_OFF  10000                0.0000                 0.0000       0.0000               0.0000             0.0272               0.0546              0.0630                     0.0009                0       1200000                271
+10           CCnoT_OFF   9000                0.0000                 0.0000       0.0000               0.0000             0.0226               0.0554              0.0634                     0.0012                0       1080000                245
+11            CCnw_OFF   6000                0.0000                 0.0000       0.0000               0.0000             0.0180               0.0228              0.0282                     0.0017                0        720000                172
+12             CCnw_ON   9000                0.0000                 0.0009       0.0000               0.0151             0.0149               0.0202              0.0211                     0.0014                0       1080000                253
+13               C_OFF  10000                0.0000                 0.0000       0.0000               0.0000             0.0294               0.0534              0.0619                     0.0010                0       1200000                271
+14                C_ON  10000                0.0003                 0.0014       0.0002               0.0284             0.0219               0.0472              0.0499                     0.0008                0       1200000                271
+15             Cas_OFF   2000                0.0000                 0.0000       0.0000               0.0000             0.0265               0.0590              0.0645                     0.0010                0        240000                 52
+16              Cas_ON   2000                0.0000                 0.0005       0.0000               0.0260             0.0205               0.0475              0.0505                     0.0010                0        240000                 52
+17             Cnw_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0241               0.0269              0.0331                     0.0020                0        840000                198
+18              Cnw_ON   9000                0.0002                 0.0012       0.0001               0.0140             0.0196               0.0204              0.0214                     0.0012                0       1080000                253
+19             DCC_OFF   1800                0.0000                 0.0000       0.0000               0.0000             0.1256               0.1144              0.1378                     0.0000                0        216000                 49
+20               D_OFF   1800                0.0000                 0.0000       0.0000               0.0000             0.1678               0.1256              0.1506                     0.0011                0        216000                 49
+21                D_ON   2000                0.0025                 0.0110       0.0000               0.0630             0.1180               0.1110              0.1165                     0.0005                0        240000                 56
+22             Dnw_OFF   1600                0.0000                 0.0000       0.0000               0.0000             0.1519               0.1081              0.1312                     0.0000                0        192000                 42
+23              Dnw_ON   1800                0.0039                 0.0094       0.0000               0.0511             0.1156               0.0956              0.0983                     0.0006                0        216000                 47
+24    S_immune_dip_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0224               0.0250              0.0311                     0.0000                0        840000                  0
+25     S_immune_dip_ON   9000                0.0002                 0.0010       0.0002               0.0142             0.0192               0.0169              0.0182                     0.0000                0       1080000                  0
+26  S_inflammation_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0219               0.0240              0.0297                     0.0011                0        840000                  0
+27   S_inflammation_ON   9000                0.0002                 0.0010       0.0001               0.0141             0.0189               0.0169              0.0180                     0.0011                0       1080000                  0
+28    S_param_jump_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0229               0.0254              0.0310                     0.0000                0        840000                198
+29     S_param_jump_ON   9000                0.0003                 0.0010       0.0001               0.0142             0.0202               0.0186              0.0196                     0.0000                0       1080000                271
+30    S_perm_shift_OFF   7000                0.0000                 0.0000       0.0000               0.0000             0.0219               0.0249              0.0313                     0.0000                0        840000                  0
+31     S_perm_shift_ON   9000                0.0002                 0.0011       0.0001               0.0139             0.0192               0.0179              0.0189                     0.0000                0       1080000                  0
+32     S_seed_wave_OFF  10000                0.0000                 0.0000       0.0000               0.0000             0.0287               0.0474              0.0586                     0.0000                0       1200000                  0
+33      S_seed_wave_ON  10000                0.0002                 0.0008       0.0001               0.0267             0.0215               0.0455              0.0483                     0.0000                0       1200000                  0
+{
+ "D_OFF": {
+  "organ_groups": 1108,
+  "frac_organs_cooccupied_by_2plus_lineages": 0.27978339350180503,
+  "frac_runs_2plus_lineages_present": 0.5333333333333333,
+  "frac_runs_2plus_lineages_overt": 0.2922222222222222
+ },
+ "D_ON": {
+  "organ_groups": 912,
+  "frac_organs_cooccupied_by_2plus_lineages": 0.23135964912280702,
+  "frac_runs_2plus_lineages_present": 0.6935,
+  "frac_runs_2plus_lineages_overt": 0.1305
+ },
+ "Dnw_OFF": {
+  "organ_groups": 960,
+  "frac_organs_cooccupied_by_2plus_lineages": 0.24479166666666666,
+  "frac_runs_2plus_lineages_present": 0.42625,
+  "frac_runs_2plus_lineages_overt": 0.229375
+ },
+ "Dnw_ON": {
+  "organ_groups": 791,
+  "frac_organs_cooccupied_by_2plus_lineages": 0.20859671302149177,
+  "frac_runs_2plus_lineages_present": 0.5555555555555556,
+  "frac_runs_2plus_lineages_overt": 0.11277777777777778
+ },
+ "v4_vs_C_OFF": {
+  "first_month_overlap": 0.9504920666800563,
+  "first_month_ks_p": 0.034832688428292916,
+  "overt_count_overlap": 0.90415,
+  "reservoir_count_overlap": 0.8910249999999997
+ },
+ "v4_vs_C_ON": {
+  "first_month_overlap": 0.9413952383296696,
+  "first_month_ks_p": 0.08430024056555961,
+  "overt_count_overlap": 0.9743333333333334,
+  "reservoir_count_overlap": 0.7034222222222223
+ }
+}
+{
+ "worst_terms_C_ON": {
+  "z_ge2[Prostate]": 8.96,
+  "z_ge2[ER+ Breast]": 8.56,
+  "z_ge2[Colorectal]": 4.91,
+  "z_tvd[Prostate]": 4.58,
+  "z_tvd[Colorectal]": 3.99,
+  "z_inc[Prostate]": 3.8
+ },
+ "worst_terms_v4_ON": {
+  "z_ge2[Prostate]": 9.81,
+  "z_ge2[ER+ Breast]": 5.95,
+  "z_inc[Prostate]": 2.91,
+  "z_inc[Lung]": 2.41,
+  "z_ge2[Colorectal]": 2.34,
+  "z_p_dtc[ER+ Breast]": 2.07
+ },
+ "dormant_pool_by_organ_k<400": {
+  "C_OFF": {
+   "bone": 484,
+   "lung": 554,
+   "liver": 654,
+   "lymph": 94,
+   "brain": 283,
+   "skin": 139,
+   "peritoneum": 161
+  },
+  "C_ON": {
+   "bone": 392,
+   "lung": 478,
+   "liver": 545,
+   "lymph": 85,
+   "brain": 212,
+   "skin": 106,
+   "peritoneum": 122
+  },
+  "A_OFF": {
+   "bone": 319,
+   "lung": 212,
+   "liver": 264,
+   "lymph": 55,
+   "brain": 147,
+   "skin": 40,
+   "peritoneum": 55
+  },
+  "A_ON": {
+   "bone": 282,
+   "lung": 262,
+   "liver": 310,
+   "lymph": 66,
+   "brain": 150,
+   "skin": 49,
+   "peritoneum": 71
+  }
+ },
+ "acf_residual": {
+  "A_OFF": [
+   -0.02,
+   -0.269,
+   -0.037,
+   0.001,
+   -0.191,
+   -0.172,
+   0.153,
+   0.086,
+   -0.17,
+   0.072,
+   0.068,
+   0.006
+  ],
+  "B_OFF": [
+   0.073,
+   -0.154,
+   -0.173,
+   -0.138,
+   -0.096,
+   -0.088,
+   -0.032,
+   -0.053,
+   0.063,
+   0.078,
+   0.105,
+   0.007
+  ],
+  "C0_OFF": [
+   -0.068,
+   -0.226,
+   0.054,
+   -0.004,
+   -0.206,
+   -0.253,
+   0.044,
+   0.245,
+   -0.228,
+   0.033,
+   0.22,
+   -0.012
+  ],
+  "C_OFF": [
+   -0.078,
+   -0.117,
+   -0.119,
+   0.023,
+   0.038,
+   -0.258,
+   0.027,
+   -0.08,
+   0.007,
+   0.057,
+   0.102,
+   -0.139
+  ],
+  "A_ON": [
+   -0.141,
+   -0.048,
+   -0.165,
+   0.008,
+   -0.084,
+   -0.262,
+   0.02,
+   0.137,
+   -0.027,
+   -0.042,
+   0.133,
+   -0.028
+  ],
+  "C_ON": [
+   -0.229,
+   0.075,
+   -0.151,
+   0.072,
+   -0.097,
+   -0.147,
+   -0.07,
+   -0.072,
+   0.0,
+   0.018,
+   0.011,
+   0.061
+  ],
+  "D_ON": [
+   -0.129,
+   -0.216,
+   0.005,
+   0.084,
+   -0.127,
+   -0.313,
+   -0.027,
+   0.218,
+   -0.036,
+   -0.016,
+   0.075,
+   0.077
+  ]
+ },
+ "acf_band_95": 0.189,
+ "explained": {
+  "C_OFF": {
+   "n": 10000,
+   "mcfadden_type_only": 0.0767482800985172,
+   "plus_sampled_params": 0.08855953847907572,
+   "plus_shock_counts": 0.1419190669269944,
+   "plus_realized_shed": 0.5750572967186498,
+   "coef_params_and_shocks": {
+    "R_circ": -0.051,
+    "R_dorm": -0.008,
+    "vt": -0.251,
+    "col_accept": 0.055,
+    "shed_mult": 0.087,
+    "exit_mult": 0.841,
+    "rest_load": 0.028,
+    "homing": -0.006,
+    "k_arrival": -0.014,
+    "k_wake": 0.011,
+    "crowd_k": -0.024,
+    "imm_exh": 0.037,
+    "shock_inflammation": 0.038,
+    "shock_perm_shift": -0.026,
+    "shock_immune_dip": 0.001,
+    "shock_seed_wave": 0.591,
+    "shock_param_jump": 0.038
+   }
+  },
+  "C_ON": {
+   "n": 10000,
+   "mcfadden_type_only": 0.0699239605074734,
+   "plus_sampled_params": 0.0855979308695256,
+   "plus_shock_counts": 0.12185837115378606,
+   "plus_realized_shed": 0.4915381163838486,
+   "coef_params_and_shocks": {
+    "R_circ": 0.007,
+    "R_dorm": -0.032,
+    "vt": -0.254,
+    "col_accept": 0.093,
+    "shed_mult": 0.127,
+    "exit_mult": 0.783,
+    "rest_load": 0.019,
+    "homing": -0.033,
+    "k_arrival": -0.013,
+    "k_wake": 0.017,
+    "crowd_k": -0.055,
+    "imm_exh": -0.011,
+    "sp_capacity": -0.002,
+    "sp_perm": 0.122,
+    "shock_inflammation": 0.057,
+    "shock_perm_shift": 0.004,
+    "shock_immune_dip": -0.002,
+    "shock_seed_wave": 0.48,
+    "shock_param_jump": 0.037
+   }
+  },
+  "Cnw_OFF": {
+   "n": 7000,
+   "mcfadden_type_only": 0.041927621491228306,
+   "plus_sampled_params": 0.053819815098104185,
+   "plus_shock_counts": 0.05448181934441165,
+   "plus_realized_shed": 0.721830996251328,
+   "coef_params_and_shocks": {
+    "R_circ": -0.053,
+    "R_dorm": -0.012,
+    "vt": -0.183,
+    "col_accept": 0.086,
+    "shed_mult": 0.164,
+    "exit_mult": 0.53,
+    "rest_load": 0.061,
+    "homing": -0.036,
+    "k_arrival": 0.033,
+    "k_wake": -0.009,
+    "crowd_k": -0.056,
+    "imm_exh": 0.044,
+    "shock_inflammation": 0.032,
+    "shock_perm_shift": -0.022,
+    "shock_immune_dip": 0.033,
+    "shock_seed_wave": 0.0,
+    "shock_param_jump": 0.043
+   }
+  },
+  "Cnw_ON": {
+   "n": 9000,
+   "mcfadden_type_only": 0.049351217205434006,
+   "plus_sampled_params": 0.07074933603754097,
+   "plus_shock_counts": 0.07212497800487294,
+   "plus_realized_shed": 0.6589009842344811,
+   "coef_params_and_shocks": {
+    "R_circ": -0.035,
+    "R_dorm": 0.012,
+    "vt": -0.201,
+    "col_accept": 0.062,
+    "shed_mult": 0.279,
+    "exit_mult": 0.666,
+    "rest_load": 0.078,
+    "homing": -0.007,
+    "k_arrival": -0.01,
+    "k_wake": 0.02,
+    "crowd_k": -0.106,
+    "imm_exh": -0.044,
+    "sp_capacity": 0.009,
+    "sp_perm": 0.126,
+    "shock_inflammation": 0.03,
+    "shock_perm_shift": 0.017,
+    "shock_immune_dip": 0.037,
+    "shock_seed_wave": 0.0,
+    "shock_param_jump": 0.089
+   }
+  }
+ }
+}
+     arm         shock  n_events  colonize_did  colonize_lo  colonize_hi  active_did  active_lo  active_hi  clear_did
+0  C_OFF  inflammation     10121       0.00055     -0.00094      0.00205    -0.05537   -0.10851   -0.00223    0.00022
+1  C_OFF    perm_shift     10111       0.00080     -0.00060      0.00220    -0.00894   -0.06044    0.04256   -0.00001
+2  C_OFF    immune_dip      9855       0.00050     -0.00097      0.00197     0.05858    0.00477    0.11238   -0.00729
+3  C_OFF     seed_wave      9935       0.01584      0.01423      0.01744     1.54989    1.49396    1.60581    0.02302
+4  C_OFF    param_jump     10079       0.00090     -0.00056      0.00236    -0.01724   -0.07016    0.03569    0.00136
+5   C_ON  inflammation     10121       0.00005     -0.00071      0.00080    -0.04122   -0.07743   -0.00501   -0.00030
+6   C_ON    perm_shift     10111      -0.00017     -0.00086      0.00052    -0.00919   -0.04473    0.02635   -0.00068
+7   C_ON    immune_dip      9855       0.00042     -0.00030      0.00115     0.02090   -0.01720    0.05899   -0.00501
+8   C_ON     seed_wave      9935       0.00397      0.00317      0.00478     0.91451    0.87429    0.95473    0.02152
+9   C_ON    param_jump     10079      -0.00004     -0.00077      0.00068    -0.00446   -0.04170    0.03278    0.00197

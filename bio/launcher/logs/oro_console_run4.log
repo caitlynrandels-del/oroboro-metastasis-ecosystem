@@ -1,0 +1,28 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+==> running /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+[oro-job eco-bio 2026-11-28 15:36:42 MST] start; root=/workspace/oroboro-metastasis-ecosystem-bio; stages=['charts', 'cilia', 'shading', 'guard']; cwd=/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio
+[oro-job eco-bio 2026-11-28 15:36:42 MST] stage midi: python3 midi_encode.py
+[oro-job eco-bio 2026-11-28 15:36:48 MST] stage midi ok (6 s)
+[oro-job eco-bio 2026-11-28 15:36:48 MST] stage charts: python3 charts_eco.py
+[oro-job eco-bio 2026-11-28 15:36:55 MST] stage charts ok (7 s)
+[oro-job eco-bio 2026-11-28 15:36:55 MST] stage charts_bio: python3 charts_bio.py
+    bio charts written
+[oro-job eco-bio 2026-11-28 15:36:57 MST] stage charts_bio ok (2 s)
+[oro-job eco-bio 2026-11-28 15:36:57 MST] stage viewer: python3 make_viewer.py
+    viewer written 2691 cells
+[oro-job eco-bio 2026-11-28 15:36:58 MST] stage viewer ok (1 s)
+[oro-job eco-bio 2026-11-28 15:36:58 MST] stage export: python3 export_compact.py
+    v4 code+params hash before=ff64a98f43c0c9f8 after=ff64a98f43c0c9f8 unchanged=True
+[oro-job eco-bio 2026-11-28 15:37:37 MST] stage export ok (39 s)
+[oro-job eco-bio 2026-11-28 15:37:37 MST] stage analyze_cilia: python3 analyze_cilia.py
+    carpet analysis written
+[oro-job eco-bio 2026-11-28 15:37:42 MST] stage analyze_cilia ok (5 s)
+[oro-job eco-bio 2026-11-28 15:37:42 MST] stage midi_cilia: python3 midi_cilia.py
+    carpet midi written
+[oro-job eco-bio 2026-11-28 15:37:45 MST] stage midi_cilia ok (3 s)
+[oro-job eco-bio 2026-11-28 15:37:45 MST] stage analyze_shading: python3 analyze_shading.py
+    shading analysis written
+[oro-job eco-bio 2026-11-28 15:37:54 MST] stage analyze_shading ok (9 s)
+[oro-job eco-bio 2026-11-28 15:37:56 MST] protected dirs (v3, v4, schematic ecosystem, original launcher) unchanged=True
+[oro-job eco-bio 2026-11-28 15:37:56 MST] job finished

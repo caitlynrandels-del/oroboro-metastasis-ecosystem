@@ -1,0 +1,16 @@
+# captured 2026-11-28 13:22 MST
+oro 0.1.0 — toolchain check
+host: Linux x86_64
+
+This machine is not macOS.
+HTML and Python paths can be tested here.
+Swift / visionOS / Xcode / simulator steps can only run on a Mac with Xcode.
+A compiled .app cannot be produced on Linux.
+
+  OK     python3          /usr/bin/python3 (Python 3.13.5)
+  OK     gh               /usr/local/bin/gh (gh version 2.103.0 (2026-10-21))
+  SKIP   xcodebuild       not macOS — cannot run
+  SKIP   visionOS SDK     not macOS — cannot run
+  SKIP   visionOS runtime not macOS — cannot run
+  SKIP   xcodegen         not macOS — cannot run (oro still writes project.yml and a .xcodeproj here)
+  OK     oro generator    /workspace/oroboro-metastasis-ecosystem-bio/launcher/lib/gen_xcode.py

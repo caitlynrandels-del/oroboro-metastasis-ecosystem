@@ -1,0 +1,54 @@
+==> Python app
+    entry: /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+==> running /workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py
+[oro-job eco-bio 2026-11-28 13:43:20 MST] start; root=/workspace/oroboro-metastasis-ecosystem-bio; stages=['preflight', 'runs', 'analyze', 'charts', 'cilia', 'shading', 'guard']; cwd=/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio
+[oro-job eco-bio 2026-11-28 13:43:20 MST] stage preflight: python3 preflight.py
+    PASS v4 directory unchanged during preflight
+    PREFLIGHT PASS: 34/34 checks
+[oro-job eco-bio 2026-11-28 13:44:48 MST] stage preflight ok (88 s)
+[oro-job eco-bio 2026-11-28 13:44:48 MST] stage runs: python3 run_eco.py
+    [A_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=71s
+    [A_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=98s
+    [Alag_OFF] DONE stop=precision seeds/type=1600 rows=8000 verify_bad=0/15 runtime=84s
+    [B_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=84s
+    [B_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=119s
+    [C0_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=86s
+    [C0_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=134s
+    [C_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=225s
+    [C_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=233s
+    [Cas_OFF] DONE stop=fixed seeds/type=400 rows=2000 verify_bad=0/0 runtime=59s
+    [Cas_ON] DONE stop=fixed seeds/type=400 rows=2000 verify_bad=0/0 runtime=66s
+    [D_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=50s
+    [D_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/3 runtime=61s
+    [S_inflammation_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=136s
+    [S_perm_shift_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=129s
+    [S_immune_dip_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=133s
+    [S_seed_wave_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=133s
+    [S_param_jump_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=71s
+    [Cnw_OFF] DONE stop=precision seeds/type=1400 rows=7000 verify_bad=0/15 runtime=75s
+    [S_inflammation_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=105s
+    [S_perm_shift_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=104s
+    [S_immune_dip_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=104s
+    [S_seed_wave_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=120s
+    [S_param_jump_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=103s
+    [Cnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=109s
+    [Dnw_OFF] DONE stop=precision seeds/type=1600 rows=8000 verify_bad=0/3 runtime=23s
+    [Dnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=28s
+    [CC_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=394s
+    [CCnw_OFF] DONE stop=precision seeds/type=1200 rows=6000 verify_bad=0/15 runtime=239s
+    [CC_ON] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=423s
+    [CCnw_ON] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=674s
+    [CCcut_OFF] DONE stop=precision seeds/type=2000 rows=10000 verify_bad=0/15 runtime=844s
+    [CCnoT_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/15 runtime=651s
+    [DCC_OFF] DONE stop=precision seeds/type=1800 rows=9000 verify_bad=0/3 runtime=71s
+[oro-job eco-bio 2026-11-28 15:25:29 MST] stage runs ok (6041 s)
+[oro-job eco-bio 2026-11-28 15:25:29 MST] stage analyze1: python3 analyze_eco.py
+[oro-job eco-bio 2026-11-28 15:27:21 MST] stage analyze1 ok (113 s)
+[oro-job eco-bio 2026-11-28 15:27:21 MST] stage analyze2: python3 analyze_eco2.py
+[oro-job eco-bio 2026-11-28 15:27:43 MST] stage analyze2 ok (21 s)
+[oro-job eco-bio 2026-11-28 15:27:43 MST] stage compare: python3 compare_bio.py
+[oro-job eco-bio 2026-11-28 15:28:46 MST] stage compare ok (63 s)
+[oro-job eco-bio 2026-11-28 15:28:46 MST] stage charts: python3 charts_eco.py
+    Traceback (most recent call last):
+    FileNotFoundError: [Errno 2] No such file or directory: '/workspace/oroboro-metastasis-ecosystem-bio/code/../midi/encoding_summary.json'
+[oro-job eco-bio 2026-11-28 15:28:49 MST] stage charts FAILED rc=1; see /workspace/oroboro-metastasis-ecosystem-bio/launcher/logs/eco-bio_charts.log

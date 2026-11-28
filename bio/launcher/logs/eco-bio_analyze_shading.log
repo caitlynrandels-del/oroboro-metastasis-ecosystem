@@ -1,0 +1,121 @@
+
+===== 2026-11-28 15:37:45 MST python3 analyze_shading.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+         arm             organ  cell_months  p_dark  p_quiet  p_active  p_overt
+0      A_OFF              bone       104085   0.171    0.547     0.028    0.255
+1      A_OFF              lung       138451   0.134    0.383     0.018    0.465
+2      A_OFF             liver       159882   0.245    0.376     0.025    0.353
+3      A_OFF             lymph        23409   0.356    0.618     0.000    0.025
+4      A_OFF             brain        55814   0.012    0.464     0.065    0.460
+5      A_OFF              skin        25066   0.165    0.528     0.018    0.289
+6      A_OFF        peritoneum        37939   0.086    0.301     0.052    0.561
+7      A_OFF  circulation/none      1210006   0.414    0.586     0.000    0.000
+24     B_OFF              bone       113178   0.085    0.590     0.030    0.295
+25     B_OFF              lung       162018   0.082    0.390     0.028    0.499
+26     B_OFF             liver       207388   0.155    0.391     0.014    0.440
+27     B_OFF             lymph        24089   0.300    0.664     0.001    0.035
+28     B_OFF             brain        66022   0.013    0.426     0.114    0.447
+29     B_OFF              skin        38247   0.134    0.542     0.013    0.312
+30     B_OFF        peritoneum        52222   0.048    0.289     0.038    0.625
+31     B_OFF  circulation/none      1264542   0.475    0.525     0.000    0.000
+56    CC_OFF              bone       165010   0.091    0.576     0.036    0.297
+57    CC_OFF              lung       250948   0.089    0.411     0.035    0.465
+58    CC_OFF             liver       358746   0.157    0.390     0.019    0.434
+59    CC_OFF             lymph        38742   0.299    0.671     0.000    0.030
+60    CC_OFF             brain       117821   0.020    0.418     0.114    0.448
+61    CC_OFF              skin        69975   0.150    0.525     0.021    0.304
+62    CC_OFF        peritoneum        96517   0.072    0.318     0.059    0.551
+63    CC_OFF  circulation/none      2635393   0.729    0.271     0.000    0.000
+104    C_OFF              bone       217657   0.082    0.573     0.042    0.303
+105    C_OFF              lung       365909   0.081    0.405     0.037    0.477
+106    C_OFF             liver       443332   0.152    0.391     0.021    0.436
+107    C_OFF             lymph        45764   0.297    0.671     0.002    0.029
+108    C_OFF             brain       147446   0.016    0.398     0.146    0.440
+109    C_OFF              skin        88430   0.130    0.511     0.028    0.331
+110    C_OFF        peritoneum       111255   0.069    0.306     0.063    0.563
+111    C_OFF  circulation/none      2767995   0.482    0.518     0.000    0.000
+112     C_ON              bone       166286   0.251    0.605     0.032    0.112
+113     C_ON              lung       269312   0.321    0.449     0.045    0.185
+114     C_ON             liver       343412   0.372    0.418     0.045    0.165
+115     C_ON             lymph        39274   0.328    0.651     0.011    0.010
+116     C_ON             brain       112752   0.311    0.430     0.081    0.178
+117     C_ON              skin        72373   0.320    0.484     0.064    0.132
+118     C_ON        peritoneum        88093   0.379    0.308     0.080    0.232
+119     C_ON  circulation/none      2822956   0.767    0.233     0.000    0.000
+136  Cnw_OFF              bone       107634   0.075    0.582     0.042    0.301
+137  Cnw_OFF              lung       177641   0.082    0.413     0.038    0.467
+138  Cnw_OFF             liver       222356   0.138    0.399     0.021    0.442
+139  Cnw_OFF             lymph        24412   0.291    0.688     0.001    0.019
+140  Cnw_OFF             brain        67479   0.016    0.415     0.135    0.433
+141  Cnw_OFF              skin        39205   0.141    0.528     0.032    0.299
+142  Cnw_OFF        peritoneum        59751   0.063    0.296     0.065    0.576
+143  Cnw_OFF  circulation/none      1308694   0.480    0.520     0.000    0.000
+160    D_OFF              bone       174265   0.082    0.601     0.036    0.281
+161    D_OFF              lung       274694   0.073    0.420     0.047    0.460
+162    D_OFF             liver       343053   0.135    0.402     0.030    0.433
+163    D_OFF             lymph        39863   0.307    0.659     0.004    0.029
+164    D_OFF             brain       107473   0.013    0.402     0.153    0.431
+165    D_OFF              skin        62820   0.108    0.538     0.027    0.326
+166    D_OFF        peritoneum        80062   0.065    0.310     0.076    0.549
+167    D_OFF  circulation/none      1742058   0.409    0.591     0.000    0.000
+                   arm   levy_total  levy_share_dark  levy_share_quiet  levy_share_active  levy_share_overt
+0                A_OFF   319060.000              0.0             0.918              0.082               0.0
+1                 A_ON   369881.000              0.0             0.899              0.101               0.0
+2             Alag_OFF   368899.000              0.0             0.916              0.084               0.0
+3                B_OFF   444284.000              0.0             0.891              0.109               0.0
+4                 B_ON   376145.000              0.0             0.928              0.072               0.0
+5               C0_OFF   481849.545              0.0             0.863              0.137               0.0
+6                C0_ON   405975.629              0.0             0.922              0.078               0.0
+7               CC_OFF   830849.143              0.0             0.885              0.115               0.0
+8                CC_ON   637536.410              0.0             0.934              0.066               0.0
+9            CCcut_OFF   985643.780              0.0             0.860              0.140               0.0
+10           CCnoT_OFF   831717.741              0.0             0.886              0.114               0.0
+11            CCnw_OFF   394244.532              0.0             0.876              0.124               0.0
+12             CCnw_ON   404709.379              0.0             0.927              0.073               0.0
+13               C_OFF  1016519.649              0.0             0.849              0.151               0.0
+14                C_ON   646873.115              0.0             0.928              0.072               0.0
+15             Cas_OFF   191188.478              0.0             0.869              0.131               0.0
+16              Cas_ON   122903.066              0.0             0.932              0.068               0.0
+17             Cnw_OFF   496433.877              0.0             0.851              0.149               0.0
+18              Cnw_ON   409207.028              0.0             0.920              0.080               0.0
+19             DCC_OFF   671245.002              0.0             0.868              0.132               0.0
+20               D_OFF   702508.578              0.0             0.843              0.157               0.0
+21                D_ON   492846.039              0.0             0.918              0.082               0.0
+22             Dnw_OFF   574588.488              0.0             0.837              0.163               0.0
+23              Dnw_ON   404687.344              0.0             0.917              0.083               0.0
+24    S_immune_dip_OFF   485279.992              0.0             0.864              0.136               0.0
+25     S_immune_dip_ON   406953.217              0.0             0.922              0.078               0.0
+26  S_inflammation_OFF   482096.851              0.0             0.864              0.136               0.0
+27   S_inflammation_ON   406299.073              0.0             0.922              0.078               0.0
+28    S_param_jump_OFF   506979.782              0.0             0.835              0.165               0.0
+29     S_param_jump_ON   412291.296              0.0             0.916              0.084               0.0
+30    S_perm_shift_OFF   483269.598              0.0             0.860              0.140               0.0
+31     S_perm_shift_ON   406012.919              0.0             0.922              0.078               0.0
+32     S_seed_wave_OFF   985783.995              0.0             0.872              0.128               0.0
+33      S_seed_wave_ON   641091.316              0.0             0.928              0.072               0.0
+        arm       outcome     n  shade_last12_mean
+0     A_OFF         overt  1153              0.641
+1     A_OFF  dormant_only   411              0.251
+2     A_OFF    eliminated  5436              0.000
+9     B_OFF         overt  1078              0.622
+10    B_OFF  dormant_only   429              0.245
+11    B_OFF    eliminated  5493              0.000
+21   CC_OFF         overt  2139              0.652
+22   CC_OFF  dormant_only  1186              0.259
+23   CC_OFF    eliminated  5675              0.001
+39    C_OFF         overt  2681              0.649
+40    C_OFF  dormant_only  1367              0.256
+41    C_OFF    eliminated  5952              0.001
+42     C_ON         overt  1556              0.491
+43     C_ON  dormant_only  1901              0.249
+44     C_ON    eliminated  3750              0.001
+51  Cnw_OFF         overt  1028              0.628
+52  Cnw_OFF  dormant_only   445              0.245
+53  Cnw_OFF    eliminated  5527              0.000
+C_OFF transitions
+ [[1.    0.    0.    0.   ]
+ [0.012 0.978 0.005 0.006]
+ [0.003 0.083 0.868 0.045]
+ [0.    0.    0.    1.   ]
+ [0.07  0.93  0.    0.   ]]
+reconciliation {'A_OFF': (0, 840000), 'A_ON': (0, 1080000), 'Alag_OFF': (0, 960000), 'B_OFF': (0, 840000), 'B_ON': (0, 1080000), 'C0_OFF': (0, 840000), 'C0_ON': (0, 1080000), 'CC_OFF': (0, 1080000), 'CC_ON': (0, 1200000), 'CCcut_OFF': (0, 1200000), 'CCnoT_OFF': (0, 1080000), 'CCnw_OFF': (0, 720000), 'CCnw_ON': (0, 1080000), 'C_OFF': (0, 1200000), 'C_ON': (0, 1200000), 'Cas_OFF': (0, 240000), 'Cas_ON': (0, 240000), 'Cnw_OFF': (0, 840000), 'Cnw_ON': (0, 1080000), 'DCC_OFF': (0, 216000), 'D_OFF': (0, 216000), 'D_ON': (0, 240000), 'Dnw_OFF': (0, 192000), 'Dnw_ON': (0, 216000), 'S_immune_dip_OFF': (0, 840000), 'S_immune_dip_ON': (0, 1080000), 'S_inflammation_OFF': (0, 840000), 'S_inflammation_ON': (0, 1080000), 'S_param_jump_OFF': (0, 840000), 'S_param_jump_ON': (0, 1080000), 'S_perm_shift_OFF': (0, 840000), 'S_perm_shift_ON': (0, 1080000), 'S_seed_wave_OFF': (0, 1200000), 'S_seed_wave_ON': (0, 1200000)}
+shading analysis written

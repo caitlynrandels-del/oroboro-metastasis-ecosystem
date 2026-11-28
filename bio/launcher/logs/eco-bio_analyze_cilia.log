@@ -1,0 +1,44 @@
+
+===== 2026-11-28 15:37:37 MST python3 analyze_cilia.py (cwd /workspace/oroboro-metastasis-ecosystem-bio/code)
+         arm  tanks  locked_edges_mean  swept_per_tank  R_wave[lung]  R_wave[brain]  f_hz[lung]  f_hz[brain]  wavelock[lung]  wavelock[brain]  r_sync[liver]  r_sync[bone]
+0     CC_OFF   9000              4.128           2.006         0.664          0.418      14.042       36.279           0.015              0.0          0.444         0.445
+1      CC_ON  10000              4.090           1.151         0.663          0.417      14.040       36.280           0.016              0.0          0.443         0.445
+2   CCnw_OFF   6000              4.094           1.352         0.663          0.417      14.051       36.293           0.014              0.0          0.442         0.443
+3    CCnw_ON   9000              4.096           0.794         0.664          0.417      14.042       36.277           0.017              0.0          0.443         0.445
+4  CCcut_OFF  10000              0.050           0.916         0.185          0.185      14.140       36.308           0.000              0.0          0.181         0.182
+5  CCnoT_OFF   9000              3.627           2.021         0.661          0.417      14.140       36.308           0.017              0.0          0.443         0.444
+6    DCC_OFF   1800              4.166           7.910         0.675          0.421      14.070       36.276           0.014              0.0          0.452         0.448
+                                                 label  n_pairs  d_overt  d_overt_lo  d_overt_hi   d_res  d_elim  d_elim_lo  d_elim_hi
+39  CARPET: adding the ciliated carpet + strings (OFF)     9000  -0.0291     -0.0335     -0.0247 -0.0316  0.0354     0.0311     0.0398
+40                CARPET: adding carpet + strings (ON)    10000  -0.0132     -0.0164     -0.0100 -0.0458  0.0441     0.0400     0.0482
+41          CARPET: adding carpet, no seed waves (OFF)     6000  -0.0168     -0.0210     -0.0127 -0.0205  0.0237     0.0195     0.0278
+42           CARPET: adding carpet, no seed waves (ON)     9000  -0.0049     -0.0074     -0.0024 -0.0241  0.0239     0.0207     0.0271
+43      CARPET: connecting the strings (cut -> intact)     9000  -0.0199     -0.0236     -0.0162 -0.0203  0.0233     0.0196     0.0271
+44                  CARPET: adding organ-organ tethers     9000   0.0009     -0.0019      0.0037 -0.0001  0.0001    -0.0027     0.0030
+45        CARPET: carpet with strings cut vs no carpet    10000  -0.0096     -0.0125     -0.0067 -0.0111  0.0115     0.0088     0.0142
+46                         CARPET: mixed tank + carpet     9000  -0.0142     -0.0184     -0.0100 -0.0223  0.0248     0.0202     0.0294
+47                   CARPET: sponge ON-OFF with carpet     9000  -0.0954     -0.1022     -0.0887  0.2776 -0.2101    -0.2189    -0.2013
+       arm motile_wave_order     n  R_mean  p_overt  p_overt_lo  p_overt_hi  p_elim  p_elim_lo  p_elim_hi  swept  locked_edges
+0   CC_OFF               low  3000   0.410    0.250       0.235       0.265   0.615      0.598      0.633  1.930           NaN
+1   CC_OFF               mid  3000   0.549    0.226       0.212       0.242   0.641      0.623      0.658  1.889           NaN
+2   CC_OFF              high  3000   0.665    0.237       0.222       0.253   0.636      0.618      0.653  2.200           NaN
+3   CC_OFF               NaN  1705     NaN    0.249       0.229       0.270     NaN        NaN        NaN    NaN           0.0
+4   CC_OFF               NaN   533     NaN    0.244       0.209       0.282     NaN        NaN        NaN    NaN           1.0
+5   CC_OFF               NaN   383     NaN    0.238       0.198       0.283     NaN        NaN        NaN    NaN           2.0
+6   CC_OFF               NaN   346     NaN    0.266       0.222       0.315     NaN        NaN        NaN    NaN           3.0
+7   CC_OFF               NaN   405     NaN    0.247       0.207       0.291     NaN        NaN        NaN    NaN           4.0
+8   CC_OFF               NaN   587     NaN    0.220       0.188       0.255     NaN        NaN        NaN    NaN           5.0
+9   CC_OFF               NaN  5030     NaN    0.232       0.221       0.244     NaN        NaN        NaN    NaN           6.0
+10  CC_OFF               NaN    11     NaN    0.273       0.097       0.566     NaN        NaN        NaN    NaN           7.0
+11   CC_ON               low  3334   0.410    0.158       0.146       0.171   0.402      0.385      0.418  1.086           NaN
+12   CC_ON               mid  3333   0.546    0.137       0.126       0.150   0.429      0.413      0.446  1.095           NaN
+13   CC_ON              high  3333   0.665    0.131       0.120       0.143   0.426      0.410      0.443  1.273           NaN
+14   CC_ON               NaN  1896     NaN    0.160       0.145       0.178     NaN        NaN        NaN    NaN           0.0
+15   CC_ON               NaN   650     NaN    0.143       0.118       0.172     NaN        NaN        NaN    NaN           1.0
+16   CC_ON               NaN   426     NaN    0.134       0.105       0.169     NaN        NaN        NaN    NaN           2.0
+17   CC_ON               NaN   401     NaN    0.130       0.100       0.166     NaN        NaN        NaN    NaN           3.0
+18   CC_ON               NaN   470     NaN    0.123       0.097       0.156     NaN        NaN        NaN    NaN           4.0
+19   CC_ON               NaN   641     NaN    0.159       0.133       0.189     NaN        NaN        NaN    NaN           5.0
+20   CC_ON               NaN  5500     NaN    0.137       0.129       0.147     NaN        NaN        NaN    NaN           6.0
+21   CC_ON               NaN    16     NaN    0.125       0.035       0.360     NaN        NaN        NaN    NaN           7.0
+carpet analysis written

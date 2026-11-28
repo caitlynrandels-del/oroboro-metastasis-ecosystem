@@ -1,0 +1,297 @@
+{
+ "stages": [
+  {
+   "stage": "tune",
+   "cmd": [
+    "tune_bio.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 2520,
+   "end_mt": "2026-11-28 13:23:17 MST",
+   "log": "launcher/logs/eco-bio_tune.log"
+  },
+  {
+   "stage": "preflight",
+   "cmd": [
+    "preflight.py"
+   ],
+   "rc": 1,
+   "start_mt": null,
+   "seconds": 91,
+   "end_mt": "2026-11-28 13:24:47 MST",
+   "log": "launcher/logs/eco-bio_preflight.log"
+  },
+  {
+   "stage": "preflight",
+   "cmd": [
+    "preflight.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 88,
+   "end_mt": "2026-11-28 13:44:48 MST",
+   "log": "launcher/logs/eco-bio_preflight.log"
+  },
+  {
+   "stage": "runs",
+   "cmd": [
+    "run_eco.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 6041,
+   "end_mt": "2026-11-28 15:25:29 MST",
+   "log": "launcher/logs/eco-bio_runs.log"
+  },
+  {
+   "stage": "analyze1",
+   "cmd": [
+    "analyze_eco.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 113,
+   "end_mt": "2026-11-28 15:27:21 MST",
+   "log": "launcher/logs/eco-bio_analyze1.log"
+  },
+  {
+   "stage": "analyze2",
+   "cmd": [
+    "analyze_eco2.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 21,
+   "end_mt": "2026-11-28 15:27:43 MST",
+   "log": "launcher/logs/eco-bio_analyze2.log"
+  },
+  {
+   "stage": "compare",
+   "cmd": [
+    "compare_bio.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 63,
+   "end_mt": "2026-11-28 15:28:46 MST",
+   "log": "launcher/logs/eco-bio_compare.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts_eco.py"
+   ],
+   "rc": 1,
+   "start_mt": null,
+   "seconds": 3,
+   "end_mt": "2026-11-28 15:28:49 MST",
+   "log": "launcher/logs/eco-bio_charts.log"
+  },
+  {
+   "stage": "midi",
+   "cmd": [
+    "midi_encode.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 6,
+   "end_mt": "2026-11-28 15:36:48 MST",
+   "log": "launcher/logs/eco-bio_midi.log"
+  },
+  {
+   "stage": "charts",
+   "cmd": [
+    "charts_eco.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 7,
+   "end_mt": "2026-11-28 15:36:55 MST",
+   "log": "launcher/logs/eco-bio_charts.log"
+  },
+  {
+   "stage": "charts_bio",
+   "cmd": [
+    "charts_bio.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 2,
+   "end_mt": "2026-11-28 15:36:57 MST",
+   "log": "launcher/logs/eco-bio_charts_bio.log"
+  },
+  {
+   "stage": "viewer",
+   "cmd": [
+    "make_viewer.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 1,
+   "end_mt": "2026-11-28 15:36:58 MST",
+   "log": "launcher/logs/eco-bio_viewer.log"
+  },
+  {
+   "stage": "export",
+   "cmd": [
+    "export_compact.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 39,
+   "end_mt": "2026-11-28 15:37:37 MST",
+   "log": "launcher/logs/eco-bio_export.log"
+  },
+  {
+   "stage": "analyze_cilia",
+   "cmd": [
+    "analyze_cilia.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 5,
+   "end_mt": "2026-11-28 15:37:42 MST",
+   "log": "launcher/logs/eco-bio_analyze_cilia.log"
+  },
+  {
+   "stage": "midi_cilia",
+   "cmd": [
+    "midi_cilia.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 3,
+   "end_mt": "2026-11-28 15:37:45 MST",
+   "log": "launcher/logs/eco-bio_midi_cilia.log"
+  },
+  {
+   "stage": "analyze_shading",
+   "cmd": [
+    "analyze_shading.py"
+   ],
+   "rc": 0,
+   "start_mt": null,
+   "seconds": 9,
+   "end_mt": "2026-11-28 15:37:54 MST",
+   "log": "launcher/logs/eco-bio_analyze_shading.log"
+  }
+ ],
+ "invocations": [
+  {
+   "start_mt": "2026-11-28 12:16:32 MST",
+   "stages": [
+    "tune",
+    "preflight",
+    "runs",
+    "analyze",
+    "charts",
+    "guard"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "launched_by": "launcher/oro python launcher/jobs/eco-bio",
+   "parent_processes": [
+    {
+     "pid": 60578,
+     "cmd": "bash launcher/oro python launcher/jobs/eco-bio"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 12:41:16 MST",
+   "stages": [
+    "tune",
+    "preflight",
+    "runs",
+    "analyze",
+    "charts",
+    "guard"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "launched_by": "launcher/oro python launcher/jobs/eco-bio",
+   "parent_processes": [
+    {
+     "pid": 65986,
+     "cmd": "bash launcher/oro python launcher/jobs/eco-bio"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 13:43:20 MST",
+   "stages": [
+    "preflight",
+    "runs",
+    "analyze",
+    "charts",
+    "cilia",
+    "shading",
+    "guard"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "launched_by": "launcher/oro python launcher/jobs/eco-bio",
+   "parent_processes": [
+    {
+     "pid": 98401,
+     "cmd": "bash launcher/oro python launcher/jobs/eco-bio"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 15:36:41 MST",
+   "stages": [
+    "charts",
+    "cilia",
+    "shading",
+    "guard"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "launched_by": "launcher/oro python launcher/jobs/eco-bio",
+   "parent_processes": [
+    {
+     "pid": 152974,
+     "cmd": "bash launcher/oro python launcher/jobs/eco-bio"
+    }
+   ]
+  },
+  {
+   "start_mt": "2026-11-28 15:44:51 MST",
+   "stages": [
+    "guard",
+    "zip"
+   ],
+   "argv": [
+    "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio/main.py"
+   ],
+   "cwd": "/workspace/oroboro-metastasis-ecosystem-bio/launcher/jobs/eco-bio",
+   "python": "3.13.5",
+   "platform": "Linux-6.12.113+-x86_64-with-glibc2.41",
+   "launched_by": "launcher/oro python launcher/jobs/eco-bio",
+   "parent_processes": [
+    {
+     "pid": 158660,
+     "cmd": "bash launcher/oro python launcher/jobs/eco-bio"
+    }
+   ]
+  }
+ ]
+}
