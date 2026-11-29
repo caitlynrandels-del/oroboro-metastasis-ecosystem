@@ -1,0 +1,1170 @@
+{
+ "engine_files_opened": [
+  "oroboro-metastasis-wall/params/bio_couplings_tuned.json",
+  "oroboro-metastasis-wall/params/candidates_spec.json5",
+  "oroboro-metastasis-wall/params/ledger.json5",
+  "oroboro-metastasis-wall/params/organ_properties.json",
+  "oroboro-metastasis-wall/sources/pubchem_periodictable.csv",
+  "oroboro-multidb-sim-v4/data/targets/targets.json",
+  "oroboro-multidb-sim-v4/params_calibrated.json"
+ ],
+ "required_inputs": [
+  {
+   "input": "v4 calibration (params_calibrated.json)",
+   "file": "oroboro-multidb-sim-v4/params_calibrated.json",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "public targets (targets.json)",
+   "file": "oroboro-multidb-sim-v4/data/targets/targets.json",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "sourced organ properties (O2, flow, stiffness, capillary, immune)",
+   "file": "oroboro-metastasis-wall/params/organ_properties.json",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "tuned bio couplings",
+   "file": "oroboro-metastasis-wall/params/bio_couplings_tuned.json",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "wall candidates (traditional medicines, elements, astronomy analogs, pop-ups)",
+   "file": "oroboro-metastasis-wall/params/candidates_spec.json5",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "periodic-table properties",
+   "file": "oroboro-metastasis-wall/sources/pubchem_periodictable.csv",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "ledger (archive) parameters",
+   "file": "oroboro-metastasis-wall/params/ledger.json5",
+   "present": true,
+   "read_by_engine_in_this_run": true
+  },
+  {
+   "input": "extra-arms hook",
+   "file": "oroboro-metastasis-wall/params/extra_arms.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  },
+  {
+   "input": "predator layer params",
+   "file": "oroboro-metastasis-wall/params/predator.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  },
+  {
+   "input": "predator arms",
+   "file": "oroboro-metastasis-wall/params/predator_arms.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  }
+ ],
+ "code_level_inputs": {
+  "ECO_DEFAULT": {
+   "sig_src_scale": 0.05,
+   "sig_mass": 0.02,
+   "sig_D": 0.33749999999999997,
+   "sig_decay": 0.3,
+   "blood_export": 0.2,
+   "blood_decay": 0.5,
+   "sig_half": 1.0,
+   "k_arrival": 1.0,
+   "k_wake": 0.5,
+   "k_col": 0.03,
+   "crowd_r": 0.03,
+   "crowd_k": 0.02,
+   "homing": 0.3,
+   "homing_sd": 0.015,
+   "imm_rec": 0.1,
+   "imm_exh": 0.3,
+   "imm_K": 5.0,
+   "imm_gain": 1.0,
+   "sp_share": 0.5,
+   "mass_growth": 0.15,
+   "mass_K": 20.0,
+   "reseed_mass": true
+  },
+  "SHOCK_DEFAULT": {
+   "rate": 0.041666666666666664,
+   "types": [
+    "inflammation",
+    "perm_shift",
+    "immune_dip",
+    "seed_wave",
+    "param_jump"
+   ],
+   "infl_amp": [
+    1.0,
+    4.0
+   ],
+   "perm_sd": 0.3,
+   "dip": [
+    0.3,
+    0.7
+   ],
+   "dip_months": [
+    3,
+    12
+   ],
+   "wave_mean": 2.0,
+   "jump_sd": 0.3,
+   "jump_keys": [
+    "circ_clear_p",
+    "dorm_clear_p",
+    "exit_p",
+    "col_accept",
+    "valuation_threshold",
+    "sp_permeability"
+   ]
+  },
+  "VAR_DEFAULT": {
+   "sd_log": 0.25,
+   "sd_add": 0.03,
+   "sd_logit": 0.35
+  },
+  "SHADE_CUTS": [
+   0.2,
+   0.4,
+   0.7
+  ],
+  "layers": [
+   "materials",
+   "physics",
+   "heat",
+   "immune",
+   "niche",
+   "ecm",
+   "reseed"
+  ],
+  "sponge_DEFAULT_BIO": {
+   "enabled": true,
+   "circ_gate": 0.1,
+   "dorm_gate": 0.5,
+   "capacity": 40.0,
+   "hardcap_mult": 3.0,
+   "deform": 0.5,
+   "permeability": 0.05,
+   "kill": 0.0
+  },
+  "cilia_CIL_DEFAULT": {
+   "K_hh": 40.0,
+   "alpha": 0.7853981633974483,
+   "K_oo": 4.0,
+   "noise": 6.0,
+   "c_sweep": 0.15,
+   "c_hold": 0.3,
+   "c_sense": 0.2
+  },
+  "levy_weights": {
+   "clear": 1,
+   "detach": 7,
+   "fail": 2,
+   "colonize": 14,
+   "exit": 4
+  },
+  "dormancy": {
+   "initial_depth": 0.8,
+   "restore_rate": 0.25,
+   "exit_factor": 0.5,
+   "fail_gain": 0.2,
+   "high_cutoff": 0.5
+  },
+  "homeostasis": {
+   "rest_load": 40,
+   "rest_bump": 0.2
+  },
+  "salience": {
+   "valuation_threshold": 0.6482489039017174,
+   "weights": [
+    0.3,
+    0.25,
+    0.25,
+    0.2
+   ],
+   "weights_tension": [
+    0.5,
+    0.25,
+    0.1,
+    0.2
+   ],
+   "tension_hi": 0.8
+  },
+  "rates": {
+   "shed_rate": 0.0338864919025262,
+   "circ_clear_p": 0.010981872953972438,
+   "dorm_clear_p": 0.01,
+   "arrest_p": 1.0,
+   "exit_p": 0.005,
+   "col_accept": 0.65
+  }
+ },
+ "arms": {
+  "A_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "sync-null: simultaneous update only (no 3D coupling, no layers, fixed params, no shocks)",
+   "seeds_per_type_per_block": 40
+  },
+  "A_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "sync-null + sponge",
+   "seeds_per_type_per_block": 16
+  },
+  "Alag_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "diagnostic: sync-null with v4-style lagged load/mean-epi",
+   "seeds_per_type_per_block": 16
+  },
+  "B_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "tank-fixed: 3D + all cross-interactions + all layers, calibrated params, no shocks",
+   "seeds_per_type_per_block": 16
+  },
+  "B_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "tank-fixed + sponge",
+   "seeds_per_type_per_block": 16
+  },
+  "C0_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "tank + joint parameter variability, no shocks",
+   "seeds_per_type_per_block": 16
+  },
+  "C0_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "tank + joint variability + sponge, no shocks",
+   "seeds_per_type_per_block": 16
+  },
+  "C_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem: tank + joint variability + mid-run shocks",
+   "seeds_per_type_per_block": 40
+  },
+  "C_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem + sponge",
+   "seeds_per_type_per_block": 40
+  },
+  "Cas_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem, random-order asynchronous update",
+   "seeds_per_type_per_block": 6
+  },
+  "Cas_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem + sponge, asynchronous",
+   "seeds_per_type_per_block": 6
+  },
+  "D_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "MIXED tank: all five lineages in one body, full ecosystem",
+   "seeds_per_type_per_block": 40
+  },
+  "D_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "MIXED tank + sponge",
+   "seeds_per_type_per_block": 16
+  },
+  "S_inflammation_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'inflammation' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_perm_shift_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'perm_shift' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_immune_dip_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'immune_dip' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_seed_wave_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'seed_wave' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_param_jump_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'param_jump' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "Cnw_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: full ecosystem without seed waves (other four shock types at the same per-type rate)",
+   "seeds_per_type_per_block": 16
+  },
+  "S_inflammation_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'inflammation' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_perm_shift_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'perm_shift' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_immune_dip_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'immune_dip' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_seed_wave_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'seed_wave' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "S_param_jump_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: joint variability + only 'param_jump' shocks at rate 1/120 per month",
+   "seeds_per_type_per_block": 16
+  },
+  "Cnw_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: full ecosystem without seed waves (other four shock types at the same per-type rate)",
+   "seeds_per_type_per_block": 16
+  },
+  "Dnw_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: mixed tank without seed waves (clean solo-vs-mixed contrast against Cnw)",
+   "seeds_per_type_per_block": 16
+  },
+  "Dnw_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "follow-up: mixed tank without seed waves (clean solo-vs-mixed contrast against Cnw)",
+   "seeds_per_type_per_block": 16
+  },
+  "CC_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  },
+  "CCnw_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "carpet + strings, no seed waves (vs Cnw)",
+   "seeds_per_type_per_block": 16
+  },
+  "CC_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  },
+  "CCnw_ON": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "carpet + strings, no seed waves (vs Cnw)",
+   "seeds_per_type_per_block": 16
+  },
+  "CCcut_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "carpet with all strings cut (no hair-hair, organ-organ or hair-cell coupling): hairs beat independently",
+   "seeds_per_type_per_block": 16
+  },
+  "CCnoT_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "carpet, organ-organ tethers cut only",
+   "seeds_per_type_per_block": 16
+  },
+  "DCC_OFF": {
+   "kind": "eco",
+   "mode": null,
+   "desc": "MIXED tank + carpet + strings",
+   "seeds_per_type_per_block": 16
+  },
+  "Wjoint_OFF": {
+   "kind": "wall",
+   "mode": "joint",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 16
+  },
+  "Wmax_OFF": {
+   "kind": "wall",
+   "mode": "max",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  },
+  "LW_OFF": {
+   "kind": "ledger",
+   "mode": "none",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 16
+  },
+  "ALL_OFF": {
+   "kind": "ledger",
+   "mode": "max",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  },
+  "Wjoint_ON": {
+   "kind": "wall",
+   "mode": "joint",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 16
+  },
+  "Wmax_ON": {
+   "kind": "wall",
+   "mode": "max",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  },
+  "LW_ON": {
+   "kind": "ledger",
+   "mode": "none",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 16
+  },
+  "ALL_ON": {
+   "kind": "ledger",
+   "mode": "max",
+   "desc": "FULL ecosystem + ciliated carpet with strings (Oroboro construct)",
+   "seeds_per_type_per_block": 40
+  }
+ },
+ "n_arms": 42,
+ "horizon_months": 480,
+ "blocks": 5,
+ "prior_results": [
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/arm_summary.csv",
+   "use": "read by respond add-on as 120-month reference"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/bio_vs_schematic_paired.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/carpet_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/carpet_share_changes.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/carpet_sync_vs_outcome.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/carpet_synchrony.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/comparisons.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/effects_bio_vs_schematic.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/first_site_heldout.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/fit_bio_vs_schematic.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/locked_edges.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/residual_zscores.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_band_distribution.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_by_outcome.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_levy_by_band.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_transitions.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_voxel_bands.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shock_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/spatial_clusters.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/trajectory_regimes.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/shade_reconciliation.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/data/analysis/stage2_key.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Colorectal_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_ERpBreast_k9.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Lung_k0.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Melanoma_k24.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Prostate_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/D_ON_mixed_k10.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/carpet_CC_ON_Colorectal_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/carpet_CC_ON_Lung_k0.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/carpet_CCcut_OFF_Colorectal_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/carpet_CCcut_OFF_Lung_k0.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/carpet_encoding_summary.json",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/encoding_summary.json",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Colorectal_k2_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_ERpBreast_k9_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Lung_k0_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Melanoma_k24_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/C_ON_Prostate_k2_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/midi/D_ON_mixed_k10_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "bio",
+   "file": "oroboro-metastasis-ecosystem-bio/RESULTS_SUMMARY.md",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/arm_summary.csv",
+   "use": "read by respond add-on as 120-month reference"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/comparisons.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/locked_edges.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/residual_zscores.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/shock_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/spatial_clusters.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/trajectory_regimes.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/data/analysis/stage2_key.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Colorectal_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_ERpBreast_k9.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Lung_k0.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Melanoma_k23.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Prostate_k2.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/D_ON_mixed_k10.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/encoding_summary.json",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Colorectal_k2_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_ERpBreast_k9_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Lung_k0_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Melanoma_k23_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/C_ON_Prostate_k2_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/midi/D_ON_mixed_k10_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "schematic",
+   "file": "oroboro-metastasis-ecosystem/RESULTS_SUMMARY.md",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/archive_hide_vs_purge.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/archive_timing_stellar_onset.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/attribution.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/candidate_effect_clusters.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/channel_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/channel_overlap_jaccard.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/family_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/interactions_overt.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_A_effect_on_baseline.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_B_injection_x_ledger.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_C_attribution_ledger_on.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_D_second_arrival.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_E_hide_vs_purge.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_F_timing.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/locked_edges.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/locked_edges_attribution.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/max_arm_paired.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/overall_paired.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/popup_type_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/residuals_by_group.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/shade_attribution.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/shade_bands.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/spatial_cluster_attribution.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/spatial_clusters_per_tank.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/stellar_effects.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/ledger_results.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/data/analysis/wall_results.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_MAX_Melanoma_k0_spOFF_base.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_MAX_Melanoma_k0_spOFF_inj.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_both_overt_Colorectal_k2_spON_base.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_both_overt_Colorectal_k2_spON_inj.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_induced_Prostate_k2_spOFF_base.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_induced_Prostate_k2_spOFF_inj.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_prevented_Colorectal_k2_spOFF_base.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_prevented_Colorectal_k2_spOFF_inj.mid",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/encoding_summary.json",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_MAX_Melanoma_k0_spOFF_base_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_MAX_Melanoma_k0_spOFF_inj_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_both_overt_Colorectal_k2_spON_base_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_both_overt_Colorectal_k2_spON_inj_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_induced_Prostate_k2_spOFF_base_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_induced_Prostate_k2_spOFF_inj_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_prevented_Colorectal_k2_spOFF_base_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/midi/pair_prevented_Colorectal_k2_spOFF_inj_states.txt",
+   "use": "encoding of earlier outputs (MIDI / bit-string); not an engine input"
+  },
+  {
+   "run": "wall",
+   "file": "oroboro-metastasis-wall/RESULTS_SUMMARY.md",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/baseline_by_pset.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/baseline_paired_differences.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/calibration_fit_table.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/calibration_params_by_scenario.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/dose_response_single_levers.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/identifiability_shed_profile.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/interaction_sign_reversals.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/layer_ablation_flags.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/metmap_vs_msk_agreement.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/nonmonotonic_flags.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/novelty_checks.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/novelty_checks_v4_vs_v3.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/novelty_paired.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/novelty_paired_v4_vs_v3.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/old_vs_new_baseline.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/pair_interactions.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/saturation_table.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/sensitivity_table.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/single_lever_thresholds.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/stop_rule_outcome.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/testbed_pattern_check.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/timing_table.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/type_ranking.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/v4_vs_v3.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/vt_profile.csv",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/data/analysis/key_numbers.json",
+   "use": "earlier output; not an engine input"
+  },
+  {
+   "run": "v4",
+   "file": "oroboro-multidb-sim-v4/RESULTS_SUMMARY.md",
+   "use": "earlier output; not an engine input"
+  }
+ ],
+ "missing": [],
+ "present_but_unused": [
+  {
+   "input": "extra-arms hook",
+   "file": "oroboro-metastasis-wall/params/extra_arms.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  },
+  {
+   "input": "predator layer params",
+   "file": "oroboro-metastasis-wall/params/predator.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  },
+  {
+   "input": "predator arms",
+   "file": "oroboro-metastasis-wall/params/predator_arms.json5",
+   "present": true,
+   "read_by_engine_in_this_run": false
+  }
+ ],
+ "launcher_inputs": {
+  "oro": "oro has no scientific input schema: it only detects the entry type (HTML / Python / Swift) and runs it. Its only inputs are a path and CLI flags (python, serve, vision, doctor, deploy, --dry-run...). It has no plugin or stage hook; the stage hook used here is the job's own main.py (ORO_STAGES), as in the earlier eco-bio and wall jobs."
+ }
+}
