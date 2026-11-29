@@ -1,0 +1,26 @@
+{
+ "lower": [
+  "earlier_61_120",
+  "now_121_240",
+  "later_361_480",
+  "much_later_601_720",
+  "long_121_360",
+  "half_strength_121_240",
+  "repeat_121_240_then_361_480",
+  "ON_tomorrow_241_360",
+  "ON_repeat_121_240_then_361_480"
+ ],
+ "not_distinguishable": [
+  "very_early_1_60",
+  "tomorrow_241_360",
+  "short_121_144",
+  "random_mix_121_240",
+  "ON_now_121_240"
+ ],
+ "higher": [],
+ "closed": [
+  "short_121_144",
+  "random_mix_121_240"
+ ],
+ "source": "out/inquire_v2.json"
+}

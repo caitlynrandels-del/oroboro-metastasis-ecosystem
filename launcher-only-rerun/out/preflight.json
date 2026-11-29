@@ -1,0 +1,195 @@
+{
+ "hash_mismatch": [],
+ "files_checked": 94,
+ "reproduce_original_120mo": {
+  "n": 30,
+  "n_match": 30,
+  "detail": [
+   {
+    "arm": "C_OFF",
+    "cancer": "Prostate",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Prostate",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "ER+ Breast",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "ER+ Breast",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Lung",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Lung",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Melanoma",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Melanoma",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Colorectal",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_OFF",
+    "cancer": "Colorectal",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Prostate",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Prostate",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "ER+ Breast",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "ER+ Breast",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Lung",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Lung",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Melanoma",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Melanoma",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Colorectal",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "CC_OFF",
+    "cancer": "Colorectal",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Prostate",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Prostate",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "ER+ Breast",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "ER+ Breast",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Lung",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Lung",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Melanoma",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Melanoma",
+    "k": 1,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Colorectal",
+    "k": 0,
+    "match": true
+   },
+   {
+    "arm": "C_ON",
+    "cancer": "Colorectal",
+    "k": 1,
+    "match": true
+   }
+  ]
+ },
+ "prefix_120_of_long_run": {
+  "n": 30,
+  "n_match": 30
+ },
+ "PASS": true
+}
