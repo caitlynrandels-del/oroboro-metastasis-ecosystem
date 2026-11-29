@@ -1,4 +1,6 @@
-# oroboro-metastasis-ecosystem
+# How Cancer Cells Spread Between Organs: A Computer Simulation
+
+An exploratory model of how the body's linings and organ environments affect where spreading cancer cells settle (speculative, no clinical claims).
 
 **Speculative computational model; no clinical claims.** Every result here describes how a simulation behaves. None of it describes patients, and none of it is medical advice.
 

@@ -1,4 +1,6 @@
-# From a sequential cascade to a concurrent three-dimensional ecosystem: a stochastic model of metastatic dissemination with physiologically grounded organs, a ciliated-lining construct and provisional cell shading
+# How Cancer Cells Spread Between Organs: A Computer Simulation
+
+*An exploratory model of how the body's linings and organ environments affect where spreading cancer cells settle (speculative, no clinical claims)*
 
 Caitlyn Randels
 
@@ -142,15 +144,15 @@ Schematic run: 27 arm-conditions, 187,200 tanks, preflight “PREFLIGHT PASS: 22
 
 Replacing sequential stages by a simultaneous snapshot changed P(overt) by −0.005 (−0.008 to −0.002) and P(eliminated) by +0.038 (0.033 to 0.043); lagging the self-inclusion of newly shed cells in the load (Alag) restored v4’s values (P(reservoir) 0.226 vs 0.220). Joint variability of all parameters moved P(overt) by −0.007 (−0.011 to −0.002). Mid-run shocks raised P(overt) by +0.120 (0.112 to 0.128); seed waves alone accounted for this (+0.124 (0.117 to 0.132)), whereas the four other shock types together gave +0.001 (−0.002 to 0.004). Update order was immaterial (asynchronous vs synchronous 0.000 (−0.002 to 0.002)). Without seed waves, the ecosystem lowered P(overt) relative to v4 (−0.022 (−0.028 to −0.017)). The sponge effect grew from −0.039 (−0.043 to −0.034) in v4 to −0.061 (−0.067 to −0.055) in the ecosystem without waves and −0.112 (−0.118 to −0.105) with them. Sharing one body with four other lineages (without waves) raised each lineage’s P(overt) by +0.034 (0.027 to 0.041). Figures 1–3 show the tank, the stepwise attribution and the arm-level outcomes.
 
-![Figure 1](figures/sch_03_tank_3d.svg)
+![Figure 1](figures/sch_03_tank_3d.png)
 
 *Figure 1. Schematic run. Settled cells at month 120 pooled over the first 400 tanks per type: solo tanks (C_ON; dormant vs overt) and the mixed five-lineage tank (D_ON; coloured by lineage).*
 
-![Figure 2](figures/sch_09_stepwise_decomposition.svg)
+![Figure 2](figures/sch_09_stepwise_decomposition.png)
 
 *Figure 2. Schematic run. Paired step-by-step differences in P(overt) and P(eliminated), sponge OFF, with 95% CIs.*
 
-![Figure 3](figures/sch_01_arms_vs_v4.svg)
+![Figure 3](figures/sch_01_arms_vs_v4.png)
 
 *Figure 3. Schematic run. Outcome probabilities by arm compared with v4.*
 
@@ -170,11 +172,11 @@ Spatial clustering was largely imposed by the homing rule: arm A (no homing) had
 
 The edges that locked were frozen dormant pools and persistently closed niches, both several-fold more common in the mixed tank; sponge lock-up was rare (Figure 5). In mixed tanks 27.6% of occupied organs held ≥ 2 lineages and 30.1% of tanks had ≥ 2 lineages overt (OFF). v4 and full-ecosystem distributions overlapped strongly (first-overt month 0.94, KS p = 0.052; overt count 0.90); the largest divergence was the reservoir count with the sponge ON (0.70).
 
-![Figure 4](figures/sch_04_spatial_clustering.svg)
+![Figure 4](figures/sch_04_spatial_clustering.png)
 
 *Figure 4. Schematic run. Spatial clustering (nearest-neighbour ratio against uniform placement) by arm.*
 
-![Figure 5](figures/sch_06_locked_edges.svg)
+![Figure 5](figures/sch_06_locked_edges.png)
 
 *Figure 5. Schematic run. Locked-edge indicators by arm.*
 
@@ -192,7 +194,7 @@ Residuals: the worst-fitting terms were those of v4, the multi-organ fractions f
 
 Only seed waves produced a colonisation pulse whose interval excluded zero; it was smaller with the sponge ON (Figure 6).
 
-![Figure 6](figures/sch_07_shock_event_triggered.svg)
+![Figure 6](figures/sch_07_shock_event_triggered.png)
 
 *Figure 6. Schematic run. Event-triggered responses around each shock type compared with pseudo-events.*
 
@@ -214,11 +216,11 @@ Retuning reduced the held-out loss from 14.63 (initial couplings) to 10.98 (Figu
 | g_imm | 0.901 | dormant clearance immune gain |
 | a_perm | 1.06 | arrival x permissiveness^a |
 
-![Figure 7](figures/bio_15_tuning_trace.svg)
+![Figure 7](figures/bio_15_tuning_trace.png)
 
 *Figure 7. Bio-grounded run. Tuning trace on arm C_OFF (training seeds); dashed line, held-out loss of the selected point.*
 
-![Figure 8](figures/bio_11_organ_properties.svg)
+![Figure 8](figures/bio_11_organ_properties.png)
 
 *Figure 8. Bio-grounded run. Sourced organ properties (peritoneum and lymph pO2 and peritoneum stiffness are proxies).*
 
@@ -240,11 +242,11 @@ Physiological grounding left overt rates unchanged: paired bio − schematic dif
 
 On the held-out first-site shares (Figure 10), mean TVD was 0.140 (0.120–0.176) for v4, 0.143 (0.126–0.165) for the schematic C_OFF and 0.215 (0.193–0.239) for the bio-grounded C_OFF. Bio grounding improved colorectal (TVD 0.254 → 0.150), consistent with portal drainage and the transcoelomic route, but worsened ER+ breast (0.108 → 0.303) and prostate (0.145 → 0.321).
 
-![Figure 9](figures/bio_12_fit_schematic_vs_bio.svg)
+![Figure 9](figures/bio_12_fit_schematic_vs_bio.png)
 
 *Figure 9. Fit loss to the v4 targets, schematic versus bio-grounded ecosystem (95% bootstrap CIs; lower is closer).*
 
-![Figure 10](figures/bio_16_first_site_heldout.svg)
+![Figure 10](figures/bio_16_first_site_heldout.png)
 
 *Figure 10. Held-out MSK-MET first-site shares (never fitted): mean TVD for v4, the schematic and the bio-grounded ecosystem.*
 
@@ -270,11 +272,11 @@ Measured beat frequencies reproduced the inputs (lung 14.04 Hz, brain 36.28 Hz).
 
 Adding the lining reduced P(overt) by 0.029 (0.025 to 0.033) and raised elimination by +0.035 (0.031 to 0.040). Connecting the inter-hair strings accounted for −0.020 (−0.024 to −0.016) of this, whereas organ–organ tethers had no detectable effect (+0.001 (−0.002 to 0.004)). Seeding shifted away from the lung (lung share for lung-type tanks −0.039, prostate −0.035) toward the brain (+0.020 for lung type). With the sponge ON, tanks in the highest tertile of motile wave order had lower P(overt) than the lowest tertile (0.131 (0.120–0.143) vs 0.158 (0.146–0.171)); with the sponge OFF no monotone trend was seen (Figure 12).
 
-![Figure 11](figures/bio_17_carpet_synchrony.svg)
+![Figure 11](figures/bio_17_carpet_synchrony.png)
 
 *Figure 11. Ciliated-lining construct. Left, metachronal wave order by organ and arm (months 61–120); right, fraction of tanks with a wave lock.*
 
-![Figure 12](figures/bio_19_carpet_effects.svg)
+![Figure 12](figures/bio_19_carpet_effects.png)
 
 *Figure 12. Ciliated-lining construct. Paired differences in P(overt), P(reservoir) and P(eliminated) (95% CI).*
 
@@ -304,15 +306,15 @@ Adding the lining reduced P(overt) by 0.029 (0.025 to 0.033) and raised eliminat
 
 Shading reconciled exactly. In C_OFF the brain had the largest active share (0.15) and lymph was almost entirely quiet or dark (0.67 quiet). With the sponge ON the dark share rose to 0.25–0.38 across organs. Active cells became overt with monthly probability 0.045 versus 0.006 for quiet cells, and overt was absorbing; with the sponge ON, 0.185 of newly shed cells went directly dark (vs 0.070). Levy-weighted events were booked 85% to quiet and 15% to active cells in C_OFF (11.5% active with the ciliated lining). Mean shade in the last 12 months was 0.65 in tanks that became overt, 0.26 in dormant-only tanks and 0.001 in eliminated tanks. More than 99% of organ voxel-months were dark (Figures 13–15).
 
-![Figure 13](figures/bio_20_shade_bands_by_organ.svg)
+![Figure 13](figures/bio_20_shade_bands_by_organ.png)
 
 *Figure 13. Provisional cell shading: band shares of cell-months by organ for selected arms.*
 
-![Figure 14](figures/bio_21_shade_transitions.svg)
+![Figure 14](figures/bio_21_shade_transitions.png)
 
 *Figure 14. Provisional cell shading: monthly band-transition matrices for C_OFF (all organs, lung, liver).*
 
-![Figure 15](figures/bio_22_shade_3d_snapshots.svg)
+![Figure 15](figures/bio_22_shade_3d_snapshots.png)
 
 *Figure 15. Provisional cell shading: three-dimensional shaded snapshots of one recorded tank at months 24, 60 and 120 (blue quiet, amber active, red overt).*
 
@@ -383,7 +385,7 @@ Code, parameters, analysis tables and logs are in the two run directories (schem
 
 Each monitored tank is written as a per-month bit word: for each organ, dormant present, overt present, sponge-held present and, in the bio run, two bits for the brightest provisional shade band; one further bit marks the circulation reservoir. The words are rendered as MIDI (pitch = organ, velocity = Levy weight released, one beat per month; shade tracks at pitch + 24 + 3 × band). In the bio-run mixed tank (D_ON, seed 10) the encoding has 36 bits per month, 20 distinct words, 22 state changes and 90 silent months. Carpet files render beat frequencies four octaves up (lung exemplar 14.45 Hz beat, 4.82 Hz wave) with percussion for wave locks, tether locks and sweeps. This is an encoding of model output, not a finding (Figure 16).
 
-![Figure 16](figures/sch_10_midi_piano_roll.svg)
+![Figure 16](figures/sch_10_midi_piano_roll.png)
 
 *Figure 16. Supplementary encoding. Piano-roll rendering of the MIDI encoding of exemplar tanks (schematic run).*
 
