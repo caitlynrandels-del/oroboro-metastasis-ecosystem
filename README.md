@@ -57,3 +57,8 @@ The MIDI output is a supplementary encoding of simulated cell states. The reposi
 ## Status
 
 This is a speculative modelling exercise. The parameters, couplings and constructs (in particular the ciliated lining and the shading bands) are assumptions unless the paper explicitly gives a source for them. No clinical claims are made.
+
+## Copyright / License
+Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
+
+Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
